@@ -1,4 +1,4 @@
-# Release 1.2<beta>
+# Release 1.2β
 * Quizzes
  * Multiple Choice (both checkboxes and radiobuttons)
  * String
