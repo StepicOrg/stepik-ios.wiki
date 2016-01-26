@@ -1,3 +1,14 @@
+# Release 1.2<beta>
+* Quizzes
+ * Multiple Choice (both checkboxes and radiobuttons)
+ * String
+ * Math
+ * Number
+ * Free answer (without peer review and attachments)
+* Fixed video playback without internet connection crash
+* Changed the step displaying mechanism (dynamic content height calculation), has some problems described in a "Problems" tab
+* New FreeAnswer step icon
+
 # Release 1.1
 * Courses search mechanism
 * Swapped "my courses" and "all courses" tabs
