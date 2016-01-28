@@ -1,4 +1,4 @@
-#PageViewController + Multiple UIScrollView issues[Fixed](https://github.com/StepicOrg/stepic-ios/commit/900b2c25fc0754de21e38175ece704a109d30aaf#diff-76b09105fdf53ff947de7dbaad974d4e)
+#PageViewController + Multiple UIScrollView issues [fixed](https://github.com/StepicOrg/stepic-ios/commit/900b2c25fc0754de21e38175ece704a109d30aaf#diff-76b09105fdf53ff947de7dbaad974d4e)
 There is a problem in WebStepViewController. When the text of the step is wider than the screen size, the content is not scrolling. There is no such problem in release 1.1, because there are no multiple UIScrollViews used to present a step. 
 ## The mechanic of behavior
 ### Release 1.1
