@@ -1,3 +1,14 @@
+# Release 1.3β
+* Offline LaTeX rendering support
+* Intro video in a player for new courses
+* New units UI, which shows progress bars
+* Some placeholders for units & sections, removed red annoying error messages when they are not needed
+* Fixed quizzes bugs:
+ * Bug, when teacher or stuff could not send submission
+ * Bug with a free answer encoding
+* Some changes in course information screen
+* Inside: database new version migration, that can possibly cause a longer launch in the first time
+
 # Release 1.2
 * Quizzes
  * Multiple Choice (both checkboxes and radiobuttons)
