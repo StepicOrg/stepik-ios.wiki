@@ -7,6 +7,7 @@
  * Bug, when teacher or stuff could not send submission
  * Bug with a free answer encoding
 * Some changes in course information screen
+* Text Fields on login and registration screens now have correct autocapitalization and autocorrection mode
 * Now when you either enroll or unenroll to any course. it appears/disappears in myCourses automatically, without any refresh needed.
 * Inside: database new version migration, that can possibly cause a longer launch in the first time
 
