@@ -1,3 +1,11 @@
+# Release 1.4β
+* Added multiple target support
+* Added video player for steps, but it still needs some fixes, which are:
+ * Control icons and colors
+ * Fade in/out behavior
+ * Some inner VideoQuality refactoring (may be really **critical**!)
+ * Behavior with bad connection
+
 # Release 1.3
 * Offline LaTeX rendering support
 * Intro video in a player for new courses
