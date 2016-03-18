@@ -1,4 +1,4 @@
-# Release 1.3β
+# Release 1.3
 * Offline LaTeX rendering support
 * Intro video in a player for new courses
 * New units UI, which shows progress bars
