@@ -1,10 +1,11 @@
 # Release 1.4β
 * Added multiple target support
-* Added video player for steps, but it still needs some fixes, which are:
- * Control icons and colors [fixed](https://github.com/StepicOrg/stepic-ios/commit/2e56070ce93f6a5848a9b3ed9358e51a209e5f81)
- * Fade in/out behavior [fixed](https://github.com/StepicOrg/stepic-ios/commit/eb373362be2eaf0ff9ead98ec1fd7a8a63078aac)
- * Some inner VideoQuality refactoring (may be really **critical**!) [fixed](https://github.com/StepicOrg/stepic-ios/commit/2cfe35ad9568135c6847b2f59c99f43657ee8d30)
- * Behavior with bad connection [fixed](https://github.com/StepicOrg/stepic-ios/commit/3e694dcf6b4efe49b0456421cfdfea0bae7cb97d)
+* Added video player for steps
+ * Fully working
+ * Database migration inside - stores the video start time persistently
+ * Supports video quality change just from the player - cool feature, which needed some inner refactoring, which caused some improvements: now video quality is never a constant (270, 360, 720, 1080).
+ 
+* New step icons
 
 # Release 1.3
 * Offline LaTeX rendering support
