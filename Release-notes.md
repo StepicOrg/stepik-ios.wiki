@@ -1,7 +1,7 @@
 # Release 1.4β
 * Added multiple target support
 * Added video player for steps
- * Fully working
+ * Completely working
  * Database migration inside - stores the video start time persistently
  * Supports video quality change just from the player - cool feature, which needed some inner refactoring, which caused some improvements: now video quality is never a constant (270, 360, 720, 1080).
 * New step icons
