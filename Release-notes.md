@@ -4,7 +4,6 @@
  * Fully working
  * Database migration inside - stores the video start time persistently
  * Supports video quality change just from the player - cool feature, which needed some inner refactoring, which caused some improvements: now video quality is never a constant (270, 360, 720, 1080).
- 
 * New step icons
 
 # Release 1.3
