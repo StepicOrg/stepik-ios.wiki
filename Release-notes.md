@@ -1,4 +1,4 @@
-# Release 1.4β
+# Release 1.4
 * Added multiple target support
 * Added video player for steps
  * Completely working
