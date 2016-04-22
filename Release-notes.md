@@ -1,3 +1,6 @@
+# Release 1.5 (not even beta)
+* Notifications
+
 # Release 1.4
 * Added multiple target support
 * Added video player for steps
