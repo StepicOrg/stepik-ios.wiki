@@ -1,5 +1,7 @@
 # Release 1.5 (not even beta)
 * Notifications
+* Step tab progresses
+* In-app updates
 
 # Release 1.4
 * Added multiple target support
