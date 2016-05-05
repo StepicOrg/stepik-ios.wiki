@@ -3,7 +3,7 @@
 * Step tab progresses
 * In-app updates
 
-# Release 1.4
+# Release 1.4 (13.04.2016)
 * Added multiple target support
 * Added video player for steps
  * Completely working
