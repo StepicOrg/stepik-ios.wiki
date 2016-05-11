@@ -1,6 +1,7 @@
-# Release 1.5 (in review)
+# Release 1.5 (13.05.2016)
 * Step tab progresses
 * In-app updates
+* Minor improvements
 
 # Release 1.4 (13.04.2016)
 * Added multiple target support
