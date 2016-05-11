@@ -1,5 +1,4 @@
-# Release 1.5 (not even beta)
-* Notifications
+# Release 1.5 (in review)
 * Step tab progresses
 * In-app updates
 
