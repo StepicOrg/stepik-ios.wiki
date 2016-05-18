@@ -1,3 +1,9 @@
+# Release 1.6 (beta 18.05.2016)
+* Notifications, which support: 
+ * Offline exit
+ * Reaction to comments and learn notifications
+ * Notification fakes, when app is in foreground mode
+
 # Release 1.5 (13.05.2016)
 * Step tab progresses
 * In-app updates
