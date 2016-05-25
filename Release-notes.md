@@ -1,4 +1,4 @@
-# Release 1.6 (beta 18.05.2016)
+# Release 1.6 (23.05.2016)
 * Notifications, which support: 
  * Offline exit
  * Reaction to comments and learn notifications
