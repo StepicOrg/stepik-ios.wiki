@@ -1,3 +1,10 @@
+# Release 1.9 beta
+* Added LaTeX support to quizzes: 
+ * Choices
+ * Sorting
+* Fixed click on learn notifications bug
+* Play video on thumbnail tap
+
 # Release 1.6 (23.05.2016)
 * Notifications, which support: 
  * Offline exit
