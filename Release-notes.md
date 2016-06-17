@@ -1,3 +1,11 @@
+# Release 1.10
+* Added LaTeX optimization for quizzes: 
+ * Choices
+ * Sorting
+* Added discussions with functionality (no LaTeX support):
+ * Displaying comments
+ * Writing comments (replies included)
+
 # Release 1.9
 * Added LaTeX support to quizzes: 
  * Choices
