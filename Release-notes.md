@@ -1,4 +1,4 @@
-# Release 1.9 beta
+# Release 1.9
 * Added LaTeX support to quizzes: 
  * Choices
  * Sorting
