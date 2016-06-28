@@ -1,3 +1,14 @@
+# Release 1.11
+* Fixed LaTeX optimization for sorting quiz
+* Added discussions functionality:
+ * Better time displaying
+ * Images
+ * Likes/Abuse
+ * Links
+ * Displaying information about the quantity of discussions/replies needed to load
+* Updating progress on lessons screen
+* Added possibility to enter lesson when it is loading
+
 # Release 1.10
 * Added LaTeX optimization for quizzes: 
  * Choices
