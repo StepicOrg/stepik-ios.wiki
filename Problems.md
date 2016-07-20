@@ -1,4 +1,4 @@
-#PageViewController + Multiple UIScrollView issues [fixed](https://github.com/StepicOrg/stepic-ios/commit/900b2c25fc0754de21e38175ece704a109d30aaf#diff-76b09105fdf53ff947de7dbaad974d4e)[refactored](https://github.com/StepicOrg/stepic-ios/commit/4426a303480498ee20f60c3d88858d8560a57b11)
+#PageViewController + Multiple UIScrollView issues [fixed](https://github.com/StepicOrg/stepic-ios/commit/900b2c25fc0754de21e38175ece704a109d30aaf#diff-76b09105fdf53ff947de7dbaad974d4e) & [refactored](https://github.com/StepicOrg/stepic-ios/commit/4426a303480498ee20f60c3d88858d8560a57b11)
 There is a problem in WebStepViewController. When the text of the step is wider than the screen size, the content is not scrolling. There is no such problem in release 1.1, because there are no multiple UIScrollViews used to present a step. 
 ## User Experience
 The text of the lesson can contain images, rich text and even LaTeX formulas. Sometimes LaTeX formulas and code can be wider than the screen, like this. At first this seemed as an easy task. The expected behavior is described on the following screenshots.
