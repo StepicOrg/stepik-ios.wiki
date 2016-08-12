@@ -1,3 +1,15 @@
+# Release 1.14
+* Multiple bug fixes
+ * Fixed multiline string quiz bug [APPS-364](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-346)
+ * Fixed submitting without internet bug [APPS-352](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-352)
+ * Fixed discussions connection error bug [APPS-356](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-356)
+ * Fixed multiline free response quiz bug [APPS-393](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-393)
+* Added ability to test courses [APPS-372](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-372)
+* Deep linking support using universal links [APPS-386](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-386)
+
+# Release 1.12
+* Fixed bad internet logout bug
+
 # Release 1.11
 * Fixed LaTeX optimization for sorting quiz
 * Added discussions functionality:
