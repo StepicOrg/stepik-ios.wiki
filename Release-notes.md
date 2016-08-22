@@ -1,3 +1,16 @@
+# Release 1.15
+* Renaming Stepic -> Stepik [APPS-374](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-374)
+* Google Cloud Messaging -> Firebase Cloud Messaging migration [APPS-452](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-452)
+* Added App Indexing support [APPS-416](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-416)
+* Sharing for: [APPS-417](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-417)
+ * Syllabus
+ * Course overview
+* Added Firebase analytics [APPS-415](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-415)
+* Added navigation through lessons in one section [APPS-414](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-414)
+* Fixed some bugs:
+ * Double first step download when opening lesson [APPS-466](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-466)
+ * Empty modules section in course overview [APPS-454](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-454)
+
 # Release 1.14
 * Multiple bug fixes
  * Fixed multiline string quiz bug [APPS-364](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-346)
