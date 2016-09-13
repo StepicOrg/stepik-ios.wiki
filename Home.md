@@ -1,4 +1,4 @@
-Welcome to the stepic-ios wiki!
+Welcome to the stepik-ios wiki!
 
 To read the release notes open the "Release notes" page.
 
