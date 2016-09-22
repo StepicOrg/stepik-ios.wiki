@@ -1,3 +1,9 @@
+# Release 1.17
+* Anonymous user support
+ * Solving steps with progress
+* Sharing for steps
+* Deep linking for steps
+
 # Release 1.15
 * Renaming Stepic -> Stepik [APPS-374](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-374)
 * Google Cloud Messaging -> Firebase Cloud Messaging migration [APPS-452](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-452)
