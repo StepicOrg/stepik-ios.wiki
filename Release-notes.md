@@ -1,3 +1,10 @@
+# Release 1.20
+* Swift 3 migration
+* Divided profile and preferences
+* Streaks now displayed
+* Added AppMetrica analytics
+* Fixed bug, when there was no image displayed in some courses (e.g. City Design)
+
 # Release 1.17
 * Anonymous user support
  * Solving steps with progress
