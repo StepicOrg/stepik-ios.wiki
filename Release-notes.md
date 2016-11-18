@@ -1,3 +1,9 @@
+# Release 1.21
+* Fixed notification bug
+* Fixed baseURL bug
+* Removed AppMetrica analytics
+* Added exam support
+
 # Release 1.20
 * Swift 3 migration
 * Divided profile and preferences
