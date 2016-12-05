@@ -1,3 +1,9 @@
+# Release 1.22
+* Fixed encoding issues in quizzes
+* Added vk & fb native login
+* Added some anonymous user analytics
+* Added streak notification support [not released this time]
+
 # Release 1.21
 * Fixed notification bug
 * Fixed baseURL bug
