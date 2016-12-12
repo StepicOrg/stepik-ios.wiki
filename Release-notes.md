@@ -1,3 +1,9 @@
+# Release 1.23
+* Fixed current streak bug
+* Added streaks notifications support
+* Fixed number quiz bug
+* Fixed adaptive course displaying
+
 # Release 1.22
 * Fixed encoding issues in quizzes
 * Added vk & fb native login
