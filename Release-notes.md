@@ -1,3 +1,9 @@
+# Release 1.24
+* Added apple watch app
+* Fixed 'open exam' bug
+* Fixed logout bug when 'solve on website' is pressed
+* Fixed jumping password
+
 # Release 1.23
 * Fixed current streak bug
 * Added streaks notifications support
