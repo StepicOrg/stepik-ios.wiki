@@ -1,3 +1,11 @@
+# Release 1.25
+* Fixed analytics for streak notifications
+* Fixed streaks behavior for disabled notifications (user behavior handling after the return from the preferences)
+* Fixed default streaks time on picker (either 20-21 or the one chosen by the user)
+* Fixed multiple course join bug
+* Changed Wrong Answer behavior in text quizzes - now the red highlight disappears when user begins editing
+* Fixed course downloading crash when pressed on refresh button on the main courses screen
+
 # Release 1.24
 * Added apple watch app
 * Fixed 'open exam' bug
