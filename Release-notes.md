@@ -1,3 +1,11 @@
+# Release 1.27
+* Fixed no video in step crash
+* Fixed multiple course join via logout crash APPS-853
+* Added matching quiz
+* Fixed crash when user has no courses
+* Added analytics for bad token refreshes
+* Added Yandex Mobile Metrica & Mixpanel 
+
 # Release 1.25
 * Fixed analytics for streak notifications
 * Fixed streaks behavior for disabled notifications (user behavior handling after the return from the preferences)
