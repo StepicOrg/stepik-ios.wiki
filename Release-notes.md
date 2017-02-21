@@ -1,3 +1,8 @@
+# Release 1.28
+* Fixed video layout in first/last step
+* Added FillBlanks quiz (no LaTeX support)
+* Added svg support for profile photos
+
 # Release 1.27
 * Fixed no video in step crash
 * Fixed multiple course join via logout crash APPS-853
