@@ -1,3 +1,11 @@
+# Release 1.29
+* Fixed anonymous streaks behaviour in preferences & in submissions
+* Fixed bug with wrong search results
+* Added new explore 
+* Removed MagicalRecord from User model to provide AppleTV code reusability
+* Updated RGPageViewController -> Fixed bug with missing step selection in lessons with more than 7 steps
+* Fixed Universal Links "Open in browser" for correct course bug
+
 # Release 1.28
 * Fixed video layout in first/last step
 * Added FillBlanks quiz (no LaTeX support)
