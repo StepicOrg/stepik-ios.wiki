@@ -6,6 +6,8 @@
 * Updated RGPageViewController -> Fixed bug with missing step selection in lessons with more than 7 steps
 * Fixed Universal Links "Open in browser" for correct course bug
 * Fixed SVG avatars support in discussions & course preview
+* Added asynchronous SVG avatar download
+* Added deleted comment indication
 
 
 # Release 1.28
