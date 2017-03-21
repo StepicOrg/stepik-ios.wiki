@@ -3,6 +3,9 @@
 * Changed Courses screen layout
 * Added "Learn" button to Course overview
 * Merged logout for token 401 refresh error
+* Empty Sections & Units download is correct now
+* Fixed bug when courses with null progresses were not displayed
+
 
 # Release 1.29 (released 14.03.2017)
 * Fixed anonymous streaks behaviour in preferences & in submissions
