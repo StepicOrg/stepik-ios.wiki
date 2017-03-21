@@ -1,4 +1,9 @@
-# Release 1.29
+# Release 1.30 (beta 21.03.2017)
+* Added "Continue learning" feature to steps
+* Changed Courses screen layout
+* Added "Learn" button to Course overview
+
+# Release 1.29 (released 14.03.2017)
 * Fixed anonymous streaks behaviour in preferences & in submissions
 * Fixed bug with wrong search results
 * Added new explore 
