@@ -1,3 +1,26 @@
+# Release 1.31 (beta 5.04.2017)
+* Added nice streak view & notifications
+* Added contents navigation in lesson
+* Added progresses for sections
+* Now displaying LaTeX formulas in '\[' '\]' tags
+* Added ability to change main navigation color (inside)
+* Fixed bug when local notifications were incorrectly displayed
+* Added fastlane for further CI integration
+* Analytics for step types & login 
+* Removed duplicate quality in downloaded videos
+* Fixed layout bug for sign up on small screen landscape
+* Made instructors cell in course preview look better and moved lower
+* Not showing empty instructors in course preview 
+* Added video player play/pause control with EarPods
+* Saving chosen playback quality in video player & added preference for that
+* Added iFrame support in steps text
+* Hints are now selectable
+* Added sharing & deep linking for concrete section
+* Improved sign in & sign up process by making return buttons do things
+* Fixed bug, when exams could not be opened
+* Fixed video 0p download bug
+* Added background video downloading
+
 # Release 1.30 (released 27.03.2017)
 * Added "Continue learning" feature to steps
 * Changed Courses screen layout
