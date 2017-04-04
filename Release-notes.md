@@ -1,4 +1,4 @@
-# Release 1.30 (beta 21.03.2017)
+# Release 1.30 (released 27.03.2017)
 * Added "Continue learning" feature to steps
 * Changed Courses screen layout
 * Added "Learn" button to Course overview
