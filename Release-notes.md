@@ -1,3 +1,16 @@
+# Release 1.32 (beta 16.04.2017)
+* Added certificates
+ * Using MVP pattern for new features from now on
+ * Using Quick & Nimble for building unit tests
+* Added rate app dialog
+* Fixed shadow line in navigation bug 
+* Fixed streaks notification displaying on small screens
+* Fixed hint displaying after "Try again" bug
+* Added staff and course staff badges in discussions
+* Added activation flow tracking analytics
+* Fixed multiple warnings
+* Refactored API classes
+
 # Release 1.31 (released 12.04.2017)
 * Added nice streak view & notifications
 * Added contents navigation in lesson
