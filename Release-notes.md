@@ -1,4 +1,4 @@
-# Release 1.31 (beta 5.04.2017)
+# Release 1.31 (released 12.04.2017)
 * Added nice streak view & notifications
 * Added contents navigation in lesson
 * Added progresses for sections
