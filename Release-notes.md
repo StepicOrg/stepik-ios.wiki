@@ -1,3 +1,12 @@
+# Release 1.33 (beta 3.05.2017)
+* Added iMessage sticker extension
+* Removed steps retain cycle
+* Removed annoying choice quiz resizes without LaTeX
+* Removed annoying hint resizing without LaTeX
+* Fixed login screen not disappearing bug (caused by retain cycle)
+* Fixed mixpanel parameters upload
+* Fixed video step appearance analytics
+
 # Release 1.32 (beta 16.04.2017)
 * Added certificates
  * Using MVP pattern for new features from now on
