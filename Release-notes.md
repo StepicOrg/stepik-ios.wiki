@@ -1,5 +1,6 @@
 # Release 1.33 (beta 3.05.2017)
 * Added iMessage sticker extension
+* Added 429 on login handling
 * Removed steps retain cycle
 * Removed annoying choice quiz resizes without LaTeX
 * Removed annoying hint resizing without LaTeX
