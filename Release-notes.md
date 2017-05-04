@@ -7,6 +7,7 @@
 * Fixed login screen not disappearing bug (caused by retain cycle)
 * Fixed mixpanel parameters upload
 * Fixed video step appearance analytics
+* Fixed search connection error bug
 
 # Release 1.32 (beta 16.04.2017)
 * Added certificates
