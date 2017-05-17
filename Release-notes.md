@@ -1,8 +1,8 @@
 # Release 1.34 (beta 16.05.2017)
 * Added 3D Touch support for
- * Courses
- * Sections
- * Units
+  * Courses
+  * Sections
+  * Units
 * New login screen with social networks
 * Added local views creation
 * Fixed bug with disappearing share & download buttons on video steps
