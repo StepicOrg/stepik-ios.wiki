@@ -1,3 +1,24 @@
+# Release 1.34 (beta 16.05.2017)
+* Added 3D Touch support for
+ * Courses
+ * Sections
+ * Units
+* New login screen with social networks
+* Added local views creation
+* Fixed bug with disappearing share & download buttons on video steps
+* Fixed bug with LaTeX pipelines
+* Fixed wrong color displaying in LaTeX
+* Updated MathJax
+* Fixed english localizations
+* Added OK button for streaks
+* Fixed discussions count updating
+* Added a full size mode on image tap in step content
+* Transfered app to Stepik corporate account
+* Fixed certificates -> profile tab bar displaying
+* Fixed previous lesson behavior, when there is bad connection
+* Anonymous users now proceed to "Find Courses" tab after opening the app
+
+
 # Release 1.33 (beta 3.05.2017)
 * Added iMessage sticker extension
 * Added 429 on login handling
