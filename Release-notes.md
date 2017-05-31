@@ -1,3 +1,9 @@
+# Release 1.35
+* Added submission restrictions handling
+* Released Adaptive 1838 application
+* Changed Pagination for steps
+  * Refactored to MVP
+
 # Release 1.34 (beta 16.05.2017)
 * Added 3D Touch support for
   * Courses
