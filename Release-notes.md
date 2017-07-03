@@ -1,3 +1,10 @@
+# Release 1.37
+* Code quiz
+  * Language choice
+  * Analytics
+  * Fullscreen mode
+  * Persistent code snippet storage
+
 # Release 1.35
 * Added submission restrictions handling
 * Released Adaptive 1838 application
