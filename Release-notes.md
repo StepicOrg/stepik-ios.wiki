@@ -1,3 +1,11 @@
+# Release 1.38
+* Better code quiz
+  * Autocomplete
+  * Toolbar
+  * Automatic tabulation
+  * Paired symbols autocompletion
+* Fastlane testing command added
+
 # Release 1.37
 * Code quiz
   * Language choice
