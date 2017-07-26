@@ -1,5 +1,5 @@
 Welcome to the stepik-ios wiki!
 
-To read the release notes open the "Release notes" page.
+## Release notes
+* [Main](https://github.com/StepicOrg/stepik-ios/wiki/Release-notes-%5BMain%5D)
 
-To read some thoughts about problems open the "Problems" page.
