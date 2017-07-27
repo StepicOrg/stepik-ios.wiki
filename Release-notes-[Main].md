@@ -1,3 +1,10 @@
+# Release 1.39
+* Better code quiz
+ * Adaptive content size
+ * Reset code alert
+* Anonymous sign in placeholders
+* Fill Blanks HTML support added
+
 # Release 1.38
 * Better code quiz
   * Autocomplete
