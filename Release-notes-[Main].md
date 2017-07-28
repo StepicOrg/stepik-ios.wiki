@@ -1,7 +1,7 @@
 # Release 1.39
 * Better code quiz
- * Adaptive content size
- * Reset code alert
+  * Adaptive content size
+  * Reset code alert
 * Anonymous sign in placeholders
 * Fill Blanks HTML support added
 
