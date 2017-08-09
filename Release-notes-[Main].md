@@ -1,3 +1,13 @@
+# Release 1.40
+* Quiz refactoring [#66](https://github.com/StepicOrg/stepik-ios/pull/66)
+* Course search queries [#75](https://github.com/StepicOrg/stepik-ios/pull/75)
+* Fixed bad token refreshes [#77](https://github.com/StepicOrg/stepik-ios/pull/77)
+* Fixed audio block in step text [#78](https://github.com/StepicOrg/stepik-ios/pull/78)
+* Prefilling email field on bad signup with social network [#72](https://github.com/StepicOrg/stepik-ios/pull/72)
+* Fixed main screen crash by moving didSetCourses() to main thread [#73](https://github.com/StepicOrg/stepik-ios/pull/73)
+* Added time to deadlines in sections [#74](https://github.com/StepicOrg/stepik-ios/pull/74)
+
+
 # Release 1.39
 * Better code quiz
   * Adaptive content size
