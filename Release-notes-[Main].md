@@ -14,7 +14,8 @@
 * New adaptive apps [#94](https://github.com/StepicOrg/stepik-ios/pull/94)
 * Scoreboards [#92](https://github.com/StepicOrg/stepik-ios/pull/92)
 
-# Release 1.40
+# Release 1.40 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/1?closed=1)
+## Main & Common
 * Quiz refactoring [#66](https://github.com/StepicOrg/stepik-ios/pull/66)
 * Course search queries [#75](https://github.com/StepicOrg/stepik-ios/pull/75)
 * Fixed bad token refreshes [#77](https://github.com/StepicOrg/stepik-ios/pull/77)
@@ -22,14 +23,27 @@
 * Prefilling email field on bad signup with social network [#72](https://github.com/StepicOrg/stepik-ios/pull/72)
 * Fixed main screen crash by moving didSetCourses() to main thread [#73](https://github.com/StepicOrg/stepik-ios/pull/73)
 * Added time to deadlines in sections [#74](https://github.com/StepicOrg/stepik-ios/pull/74)
-
+## Adaptive
+- Stats (progress by weeks, chart with last 7 days XP, etc) [#71](https://github.com/StepicOrg/stepik-ios/pull/71)
+- Achievements [#71](https://github.com/StepicOrg/stepik-ios/pull/71)
+- Local push notifications [#76](https://github.com/StepicOrg/stepik-ios/pull/76)
+- Fix crash when course passed [#81](https://github.com/StepicOrg/stepik-ios/pull/81)
+- Fix bad token refresh [#77](https://github.com/StepicOrg/stepik-ios/pull/77)
 
 # Release 1.39
+## Main & Common
 * Better code quiz
   * Adaptive content size
   * Reset code alert
 * Anonymous sign in placeholders
 * Fill Blanks HTML support added
+## Adaptive (v 1.2)
+- Completely redesigned UI
+- Removed auth and registration
+- New interactive onboarding with tutorial
+- New rating system, levels and progress
+- Bug fixes and code refactoring
+- Optimized recommendations loading
 
 # Release 1.38
 * Better code quiz
