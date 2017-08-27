@@ -1,3 +1,19 @@
+# Release 1.41 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/2?closed=1)
+## Main & Common
+* Quizzes -> MVP [#86](https://github.com/StepicOrg/stepik-ios/pull/86)
+* SwiftLint [#85](https://github.com/StepicOrg/stepik-ios/pull/85)
+* Search Queries improvements [#87](https://github.com/StepicOrg/stepik-ios/pull/87)
+* Section progress updates after solved step [#89](https://github.com/StepicOrg/stepik-ios/pull/89)
+* Selection of initial step with bad connection [#91](https://github.com/StepicOrg/stepik-ios/pull/91)
+* Perl to Code Quiz & unsupported languages support [#88](https://github.com/StepicOrg/stepik-ios/pull/88)
+* Added reply cache [#90](https://github.com/StepicOrg/stepik-ios/pull/90)
+* Fixed social auth bugs [#93](https://github.com/StepicOrg/stepik-ios/pull/93)
+* Fixed bug with UILabel over LaTeX crash [#96](https://github.com/StepicOrg/stepik-ios/pull/96)
+* Fixed protocol-relative URLs [#95](https://github.com/StepicOrg/stepik-ios/pull/95)
+## Adaptive
+* New adaptive apps [#94](https://github.com/StepicOrg/stepik-ios/pull/94)
+* Scoreboards [#92](https://github.com/StepicOrg/stepik-ios/pull/92)
+
 # Release 1.40
 * Quiz refactoring [#66](https://github.com/StepicOrg/stepik-ios/pull/66)
 * Course search queries [#75](https://github.com/StepicOrg/stepik-ios/pull/75)
