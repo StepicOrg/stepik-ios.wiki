@@ -1,3 +1,14 @@
+# Release 1.42 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/3?closed=1)
+## Main & Common
+* Improved fastlane integration [#99](https://github.com/StepicOrg/stepik-ios/pull/99)
+* New profile [#106](https://github.com/StepicOrg/stepik-ios/pull/106)
+* Fixed avatars [#102](https://github.com/StepicOrg/stepik-ios/pull/102)
+* Fixed Code Quiz crash [#105](https://github.com/StepicOrg/stepik-ios/pull/105)
+* Fixed URL autocorrection bug [#107](https://github.com/StepicOrg/stepik-ios/pull/107)
+## Adaptive
+* Fixed rate dialog [#104](https://github.com/StepicOrg/stepik-ios/pull/104)
+* Some UI fixes [#108](https://github.com/StepicOrg/stepik-ios/pull/108)
+
 # Release 1.41 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/2?closed=1)
 ## Main & Common
 * Quizzes -> MVP [#86](https://github.com/StepicOrg/stepik-ios/pull/86)
