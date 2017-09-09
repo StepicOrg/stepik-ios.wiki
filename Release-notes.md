@@ -9,7 +9,7 @@
 * Fixed rate dialog [#104](https://github.com/StepicOrg/stepik-ios/pull/104)
 * Some UI fixes [#108](https://github.com/StepicOrg/stepik-ios/pull/108)
 
-# Release 1.41 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/2?closed=1)
+# Release 1.41 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/5?closed=1)
 ## Main & Common
 * Quizzes -> MVP [#86](https://github.com/StepicOrg/stepik-ios/pull/86)
 * SwiftLint [#85](https://github.com/StepicOrg/stepik-ios/pull/85)
