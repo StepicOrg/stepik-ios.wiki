@@ -1,3 +1,11 @@
+# Release 1.43 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/4?closed=1)
+## Main & Common
+* New auth [#113](https://github.com/StepicOrg/stepik-ios/pull/113)
+* New navigation [#114](https://github.com/StepicOrg/stepik-ios/pull/114)
+* Fixed avatars render [#115](https://github.com/StepicOrg/stepik-ios/pull/115)
+* New application main color [#112](https://github.com/StepicOrg/stepik-ios/pull/112)
+* Drop iOS 8 [#111](https://github.com/StepicOrg/stepik-ios/pull/111)
+
 # Release 1.42 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/3?closed=1)
 ## Main & Common
 * Improved fastlane integration [#99](https://github.com/StepicOrg/stepik-ios/pull/99)
