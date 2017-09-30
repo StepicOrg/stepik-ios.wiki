@@ -1,3 +1,15 @@
+# Release 1.44 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/6?closed=1)
+## Main & Common
+* New course widgets [#128](https://github.com/StepicOrg/stepik-ios/pull/128)
+* iOS 11 fixes 
+  * Fixed AppStore rate bug [#129](https://github.com/StepicOrg/stepik-ios/pull/129)
+  * Fixed download button in video steps [#126](https://github.com/StepicOrg/stepik-ios/pull/126)
+  * Fixed navigation scroll and profile margins [#121](https://github.com/StepicOrg/stepik-ios/pull/121)
+  * Fixed margins for units [#125](https://github.com/StepicOrg/stepik-ios/pull/125)
+  * Fixed margins for sections [#122](https://github.com/StepicOrg/stepik-ios/pull/122)
+  * Fixed margins for quizzes [#124](https://github.com/StepicOrg/stepik-ios/pull/124)
+
+
 # Release 1.43 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/4?closed=1)
 ## Main & Common
 * New auth [#113](https://github.com/StepicOrg/stepik-ios/pull/113)
