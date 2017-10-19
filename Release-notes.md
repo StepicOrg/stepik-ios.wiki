@@ -2,6 +2,7 @@
 ## Main & Common
 * Notifications center [#134](https://github.com/StepicOrg/stepik-ios/pull/134)
 * Fixed crash in UILabel with html [#133](https://github.com/StepicOrg/stepik-ios/pull/133)
+* Updated Koloda pod in adaptive app [#137](https://github.com/StepicOrg/stepik-ios/pull/137)
 
 # Release 1.44 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/6?closed=1)
 ## Main & Common
