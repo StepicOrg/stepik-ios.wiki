@@ -1,3 +1,17 @@
+# Release 1.46 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/8?closed=1)
+## Main & Common
+* New home [#152](https://github.com/StepicOrg/stepik-ios/pull/152)
+* New Tab Bar [#155](https://github.com/StepicOrg/stepik-ios/pull/155) [#146](https://github.com/StepicOrg/stepik-ios/pull/146)
+* PagerController crash fixes [#151](https://github.com/StepicOrg/stepik-ios/pull/151)
+* Fixed performRequest token refresh race [#157](https://github.com/StepicOrg/stepik-ios/pull/157)
+* Removed video quality label in video steps [#150](https://github.com/StepicOrg/stepik-ios/pull/150)
+* Support font style tags in profile [#148](https://github.com/StepicOrg/stepik-ios/pull/148)
+* 'Next lesson' between sections [#147](https://github.com/StepicOrg/stepik-ios/pull/147)
+* Code Quiz scroll fixes [#143](https://github.com/StepicOrg/stepik-ios/pull/143)
+* Analytics fixes [#142](https://github.com/StepicOrg/stepik-ios/pull/142) [#154](https://github.com/StepicOrg/stepik-ios/pull/154)
+* Auth connection error message [#149](https://github.com/StepicOrg/stepik-ios/pull/142) [#154](https://github.com/StepicOrg/stepik-ios/pull/149)
+
+
 # Release 1.45 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/7?closed=1)
 ## Main & Common
 * Notifications center [#134](https://github.com/StepicOrg/stepik-ios/pull/134)
