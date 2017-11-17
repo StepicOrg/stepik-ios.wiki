@@ -1,3 +1,15 @@
+# Release 1.47 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/9?closed=1)
+## Main & Common
+* Fixed play/pause crash [#162](https://github.com/StepicOrg/stepik-ios/pull/162)
+* Fixed comment time [#168](https://github.com/StepicOrg/stepik-ios/pull/168)
+* Updated fabric & firebase [#170](https://github.com/StepicOrg/stepik-ios/pull/170)
+* Fixed crash in navigation between prev/next lesson [#172](https://github.com/StepicOrg/stepik-ios/pull/172)
+* Added Explore screen [#175](https://github.com/StepicOrg/stepik-ios/pull/175)
+* New widgets [#169](https://github.com/StepicOrg/stepik-ios/pull/169)
+* Fixed last step for unreachable sections [#159](https://github.com/StepicOrg/stepik-ios/pull/159)
+* Auth refactoring & minor redesign [#171](https://github.com/StepicOrg/stepik-ios/pull/171)
+* Fixed notifications bugs & refactoring [#174](https://github.com/StepicOrg/stepik-ios/pull/174)
+
 # Release 1.46 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/8?closed=1)
 ## Main & Common
 * New home [#152](https://github.com/StepicOrg/stepik-ios/pull/152)
