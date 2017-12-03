@@ -1,3 +1,13 @@
+# Release 1.48 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/10?closed=1)
+## Main & Common
+* SQL challenge [#178](https://github.com/StepicOrg/stepik-ios/pull/178)
+* End date in section description [#191](https://github.com/StepicOrg/stepik-ios/pull/191)
+* Course List Descriptions [#187](https://github.com/StepicOrg/stepik-ios/pull/187)
+* Explore tags [#186](https://github.com/StepicOrg/stepik-ios/pull/186)
+* Finding non-empty unit for 'Next lesson' [#190](https://github.com/StepicOrg/stepik-ios/pull/190)
+* Streaks on home screen [#192](https://github.com/StepicOrg/stepik-ios/pull/192)
+* Notification badges [#189](https://github.com/StepicOrg/stepik-ios/pull/189)
+
 # Release 1.47 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/9?closed=1)
 ## Main & Common
 * Fixed play/pause crash [#162](https://github.com/StepicOrg/stepik-ios/pull/162)
