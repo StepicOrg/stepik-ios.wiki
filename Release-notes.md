@@ -1,3 +1,11 @@
+# Release 1.49 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/11?closed=1)
+## Main & Common
+* Fixed deeplinks for uncached courses [#173](https://github.com/StepicOrg/stepik-ios/pull/173)
+* Animated onboarding [#201](https://github.com/StepicOrg/stepik-ios/pull/201)
+* Remote config [#200](https://github.com/StepicOrg/stepik-ios/pull/200)
+* Smart refresh for CourseList and fetching in background thread [#199](https://github.com/StepicOrg/stepik-ios/pull/199)
+* Springboard badges for all users [#203](https://github.com/StepicOrg/stepik-ios/pull/203)
+
 # Release 1.48 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/10?closed=1)
 ## Main & Common
 * SQL challenge [#178](https://github.com/StepicOrg/stepik-ios/pull/178)
