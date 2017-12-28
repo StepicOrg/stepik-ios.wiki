@@ -1,3 +1,8 @@
+# Release 1.50 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/12?closed=1)
+## Main & Common
+* Fixed crashes in WebControllerManager [#209](https://github.com/StepicOrg/stepik-ios/pull/209)
+* Fixed token refresh in notifications update [#212](https://github.com/StepicOrg/stepik-ios/pull/212)
+
 # Release 1.49 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/11?closed=1)
 ## Main & Common
 * Fixed deeplinks for uncached courses [#173](https://github.com/StepicOrg/stepik-ios/pull/173)
