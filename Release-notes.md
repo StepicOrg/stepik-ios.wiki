@@ -1,3 +1,13 @@
+# Release 1.51 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/13?closed=1)
+## Main & Common
+* Swift 4 migration + iPhone X [#210](https://github.com/StepicOrg/stepik-ios/pull/210)
+* AuthInit crash fix [#216](https://github.com/StepicOrg/stepik-ios/pull/216)
+* Adaptive Courses [#213](https://github.com/StepicOrg/stepik-ios/pull/213) & Gamification [#217](https://github.com/StepicOrg/stepik-ios/pull/217) 
+* Tooltips [#218](https://github.com/StepicOrg/stepik-ios/pull/218)
+* Fixed NotificationTimePicker crash [#220](https://github.com/StepicOrg/stepik-ios/pull/220)
+* Black app icon [#221](https://github.com/StepicOrg/stepik-ios/pull/221)
+
+
 # Release 1.50 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/12?closed=1)
 ## Main & Common
 * Fixed crashes in WebControllerManager [#209](https://github.com/StepicOrg/stepik-ios/pull/209)
