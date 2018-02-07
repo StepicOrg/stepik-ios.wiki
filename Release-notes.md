@@ -1,3 +1,12 @@
+# Release 1.52 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/14?closed=1)
+## Main & Common
+* Fixed bug with multiline code samples [#228](https://github.com/StepicOrg/stepik-ios/pull/228)
+* Clickable course widgets [#230](https://github.com/StepicOrg/stepik-ios/pull/230)
+* Fixed crash in adaptive steps [#232](https://github.com/StepicOrg/stepik-ios/pull/232)
+* Fixed bug with matching quiz height [#233](https://github.com/StepicOrg/stepik-ios/pull/233)
+* Fixed bug with navigation bar in discussions [#231](https://github.com/StepicOrg/stepik-ios/pull/231)
+* Fixed wrong adaptive progress bar behavior [#234](https://github.com/StepicOrg/stepik-ios/pull/234)
+
 # Release 1.51 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/13?closed=1)
 ## Main & Common
 * Swift 4 migration + iPhone X [#210](https://github.com/StepicOrg/stepik-ios/pull/210)
