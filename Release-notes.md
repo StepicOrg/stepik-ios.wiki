@@ -6,6 +6,7 @@
 * Fixed bug with matching quiz height [#233](https://github.com/StepicOrg/stepik-ios/pull/233)
 * Fixed bug with navigation bar in discussions [#231](https://github.com/StepicOrg/stepik-ios/pull/231)
 * Fixed wrong adaptive progress bar behavior [#234](https://github.com/StepicOrg/stepik-ios/pull/234)
+* Fixed empty CourseList crash [#236](https://github.com/StepicOrg/stepik-ios/pull/236)
 
 # Release 1.51 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/13?closed=1)
 ## Main & Common
