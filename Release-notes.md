@@ -1,3 +1,14 @@
+# Release 1.53 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/15?closed=1)
+## Main & Common
+* Adaptive target refactoring [#229](https://github.com/StepicOrg/stepik-ios/pull/229)
+* Fix expandable menu cell lags [#239](https://github.com/StepicOrg/stepik-ios/pull/239)
+* Custom audio control [#240](https://github.com/StepicOrg/stepik-ios/pull/240)
+* Deep Links for catalog and notifications [#238](https://github.com/StepicOrg/stepik-ios/pull/238)
+* Implicit update of "My Courses" using activity [#237](https://github.com/StepicOrg/stepik-ios/pull/237)
+
+## Adaptive
+* Fixed rate alert [#241](https://github.com/StepicOrg/stepik-ios/pull/241)
+
 # Release 1.52 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/14?closed=1)
 ## Main & Common
 * Fixed bug with multiline code samples [#228](https://github.com/StepicOrg/stepik-ios/pull/228)
