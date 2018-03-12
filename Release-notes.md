@@ -1,7 +1,16 @@
+# Release 1.54 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/16?closed=1)
+## Main & Common
+* Fastlane improvements and Firebase update [#244](https://github.com/StepicOrg/stepik-ios/pull/244)
+* New notifications permission request [#245](https://github.com/StepicOrg/stepik-ios/pull/245)
+* User activity in profile [#246](https://github.com/StepicOrg/stepik-ios/pull/246)
+
+## Adaptive
+* Updated adaptive targets [#243](https://github.com/StepicOrg/stepik-ios/pull/243)
+
 # Release 1.53 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/15?closed=1)
 ## Main & Common
 * Adaptive target refactoring [#229](https://github.com/StepicOrg/stepik-ios/pull/229)
-* Fix expandable menu cell lags [#239](https://github.com/StepicOrg/stepik-ios/pull/239)
+* Fixed expandable menu cell lags [#239](https://github.com/StepicOrg/stepik-ios/pull/239)
 * Custom audio control [#240](https://github.com/StepicOrg/stepik-ios/pull/240)
 * Deep Links for catalog and notifications [#238](https://github.com/StepicOrg/stepik-ios/pull/238)
 * Implicit update of "My Courses" using activity [#237](https://github.com/StepicOrg/stepik-ios/pull/237)
