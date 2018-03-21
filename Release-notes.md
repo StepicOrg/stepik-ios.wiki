@@ -1,3 +1,10 @@
+# Release 1.55 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/17?closed=1)
+## Main & Common
+* Redirect to auth after onboarding [#249](https://github.com/StepicOrg/stepik-ios/pull/249)
+* New placeholders [#250](https://github.com/StepicOrg/stepik-ios/pull/250)
+* Fixed crash in adaptive steps on iOS 9 [#251](https://github.com/StepicOrg/stepik-ios/pull/251)
+* Fixed months layout and add pages indictor in user activity view [#252](https://github.com/StepicOrg/stepik-ios/pull/252)
+
 # Release 1.54 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/16?closed=1)
 ## Main & Common
 * Fastlane improvements and Firebase update [#244](https://github.com/StepicOrg/stepik-ios/pull/244)
