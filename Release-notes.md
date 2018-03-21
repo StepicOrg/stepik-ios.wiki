@@ -5,6 +5,9 @@
 * Fixed crash in adaptive steps on iOS 9 [#251](https://github.com/StepicOrg/stepik-ios/pull/251)
 * Fixed months layout and added pages indicator in user activity view [#252](https://github.com/StepicOrg/stepik-ios/pull/252)
 
+## Apple TV
+* Apple TV app [#182](https://github.com/StepicOrg/stepik-ios/pull/182)
+
 # Release 1.54 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/16?closed=1)
 ## Main & Common
 * Fastlane improvements and Firebase update [#244](https://github.com/StepicOrg/stepik-ios/pull/244)
