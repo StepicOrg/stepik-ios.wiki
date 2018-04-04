@@ -1,3 +1,13 @@
+# Release 1.56 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/18?closed=1)
+## Main & Common
+* Replaced placeholders, loading and empty states [#256](https://github.com/StepicOrg/stepik-ios/pull/256)
+* Network layer refactoring [#262](https://github.com/StepicOrg/stepik-ios/pull/262)
+* Fixed crash in discussions [#264](https://github.com/StepicOrg/stepik-ios/pull/264)
+* Video in background [#261](https://github.com/StepicOrg/stepik-ios/pull/261)
+* Autocomplete words for Kotlin, R and Haskell [#258](https://github.com/StepicOrg/stepik-ios/pull/258)
+* Fixed bugs with webview in adaptive steps [#259](https://github.com/StepicOrg/stepik-ios/pull/259)
+* Fixed position of continue learning tooltip [#260](https://github.com/StepicOrg/stepik-ios/pull/260)
+
 # Release 1.55 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/17?closed=1)
 ## Main & Common
 * Redirect to auth after onboarding [#249](https://github.com/StepicOrg/stepik-ios/pull/249)
