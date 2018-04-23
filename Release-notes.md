@@ -1,3 +1,18 @@
+# Release 1.57 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/19?closed=1)
+## Main & Common
+* Fixed user-agent [#279](https://github.com/StepicOrg/stepik-ios/pull/279)
+* AppSee SDK [#278](https://github.com/StepicOrg/stepik-ios/pull/278)
+* Fixed placeholder in adaptive steps [#273](https://github.com/StepicOrg/stepik-ios/pull/273)
+* Code Quiz settings [#275](https://github.com/StepicOrg/stepik-ios/pull/275)
+* Fixed placeholder resize bugs [#280](https://github.com/StepicOrg/stepik-ios/pull/280)
+* Removed Sberbank [#272](https://github.com/StepicOrg/stepik-ios/pull/272)
+* New quizzes support in adaptive steps [#277](https://github.com/StepicOrg/stepik-ios/pull/277)
+* Fixed course-lists cache [#270](https://github.com/StepicOrg/stepik-ios/pull/270)
+* Fixed placeholder localization [#271](https://github.com/StepicOrg/stepik-ios/pull/271)
+
+## Adaptive
+* EGE (8290 course) [#281](https://github.com/StepicOrg/stepik-ios/pull/281)
+
 # Release 1.56 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/18?closed=1)
 ## Main & Common
 * Replaced placeholders, loading and empty states [#256](https://github.com/StepicOrg/stepik-ios/pull/256)
