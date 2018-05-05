@@ -1,3 +1,14 @@
+# Release 1.58 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/20?closed=1)
+## Main & Common
+* Label for adaptive courses [#287](https://github.com/StepicOrg/stepik-ios/pull/287)
+* Minimal supported version for adaptive courses [#290](https://github.com/StepicOrg/stepik-ios/pull/290)
+* De-anonymized adaptive leaderboards [#289](https://github.com/StepicOrg/stepik-ios/pull/289)
+* Last step redirect after course subscription [#288](https://github.com/StepicOrg/stepik-ios/pull/288)
+* Fixed placeholder resize bugs [#280](https://github.com/StepicOrg/stepik-ios/pull/280)
+* New color for unselected items in tab bar [#291](https://github.com/StepicOrg/stepik-ios/pull/291)
+* Fixed bug with empty single-choice quiz solution [#285](https://github.com/StepicOrg/stepik-ios/pull/285)
+* Fix 3D touch in course list [#292](https://github.com/StepicOrg/stepik-ios/pull/292)
+
 # Release 1.57 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/19?closed=1)
 ## Main & Common
 * Fixed user-agent [#279](https://github.com/StepicOrg/stepik-ios/pull/279)
