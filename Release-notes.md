@@ -1,3 +1,9 @@
+# Release 1.59 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/21?closed=1)
+## Main & Common
+* Code editor settings & background audio [#296](https://github.com/StepicOrg/stepik-ios/pull/296)
+* Errors refactoring [#295](https://github.com/StepicOrg/stepik-ios/pull/295)
+* Updated firebase and fixed firebase version [#297](https://github.com/StepicOrg/stepik-ios/pull/297)
+
 # Release 1.58 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/20?closed=1)
 ## Main & Common
 * Label for adaptive courses [#287](https://github.com/StepicOrg/stepik-ios/pull/287)
