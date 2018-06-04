@@ -1,3 +1,8 @@
+# Release 1.60 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/22?closed=1)
+## Main & Common
+* Personal deadlines [#300](https://github.com/StepicOrg/stepik-ios/pull/300)
+* New profile architecture [#299](https://github.com/StepicOrg/stepik-ios/pull/299)
+
 # Release 1.59 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/21?closed=1)
 ## Main & Common
 * Code editor settings & background audio [#296](https://github.com/StepicOrg/stepik-ios/pull/296)
