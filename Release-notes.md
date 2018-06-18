@@ -1,3 +1,7 @@
+# Release 1.61 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/23?closed=1)
+## Main & Common
+* Hide language widget [#302](https://github.com/StepicOrg/stepik-ios/pull/302)
+
 # Release 1.60 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/22?closed=1)
 ## Main & Common
 * Personal deadlines [#300](https://github.com/StepicOrg/stepik-ios/pull/300)
