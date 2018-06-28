@@ -1,3 +1,9 @@
+# Release 1.62 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/24?closed=1)
+## Main & Common
+* Achievements [#303](https://github.com/StepicOrg/stepik-ios/pull/303)
+* Fixed crash in time conversion [#306](https://github.com/StepicOrg/stepik-ios/pull/306)
+* Amplitude analytics [#305](https://github.com/StepicOrg/stepik-ios/pull/305)
+
 # Release 1.61 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/23?closed=1)
 ## Main & Common
 * Hide language widget [#302](https://github.com/StepicOrg/stepik-ios/pull/302)
