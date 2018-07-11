@@ -1,3 +1,17 @@
+# Release 1.63 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/25?closed=1)
+## Main & Common
+* Fixed Amplitude events [#309](https://github.com/StepicOrg/stepik-ios/pull/309)
+* Fixed personal deadlines bugs [#313](https://github.com/StepicOrg/stepik-ios/pull/313)
+* Fixed bug in fill blanks quiz [#317](https://github.com/StepicOrg/stepik-ios/pull/317)
+* Updated PromiseKit [#310](https://github.com/StepicOrg/stepik-ios/pull/310)
+* Changed auto-layout DSL to SnapKit [#308](https://github.com/StepicOrg/stepik-ios/pull/308)
+* Supported `without email` social signup error [#311](https://github.com/StepicOrg/stepik-ios/pull/311)
+* Kotlin Runnable samples [#315](https://github.com/StepicOrg/stepik-ios/pull/315)
+* Refactored HTMLBuilder [#320](https://github.com/StepicOrg/stepik-ios/pull/320)
+## Exam
+* User registration flow [#312](https://github.com/StepicOrg/stepik-ios/pull/312)
+* Structure for knowledge graph support [#318](https://github.com/StepicOrg/stepik-ios/pull/318)
+
 # Release 1.62 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/24?closed=1)
 ## Main & Common
 * Achievements [#303](https://github.com/StepicOrg/stepik-ios/pull/303)
