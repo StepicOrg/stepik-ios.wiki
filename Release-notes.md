@@ -1,3 +1,15 @@
+# Release 1.64 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/26?closed=1)
+## Main & Common
+* New downloader in Section, Unit & Downloads controllers [#334](https://github.com/StepicOrg/stepik-ios/pull/334)
+* Amplitude 1.64 [#333](https://github.com/StepicOrg/stepik-ios/pull/333)
+* Fixed CourseList animations crashes (probably) [#331](https://github.com/StepicOrg/stepik-ios/pull/331)
+* AppsFlyer integration [#326](https://github.com/StepicOrg/stepik-ios/pull/326)
+* New file downloader [#322](https://github.com/StepicOrg/stepik-ios/pull/322)
+* Fix CongratulationViewController share URL [#330](https://github.com/StepicOrg/stepik-ios/pull/330)
+* Fixed discussion styles [#336](https://github.com/StepicOrg/stepik-ios/pull/336)
+## Exam
+* Exam application content [#329](https://github.com/StepicOrg/stepik-ios/pull/329)
+
 # Release 1.63 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/25?closed=1)
 ## Main & Common
 * Fixed Amplitude events [#309](https://github.com/StepicOrg/stepik-ios/pull/309)
