@@ -1,3 +1,17 @@
+# Release 1.66 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/28?closed=1)
+## Main & Common
+* Stories [#341](https://github.com/StepicOrg/stepik-ios/pull/341)
+* Fixed crash on 32-bit devices [#344](https://github.com/StepicOrg/stepik-ios/pull/344)
+
+# Release 1.65 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/27?closed=1)
+**Release skipped**
+## Main & Common
+* Fastlane improvements [#335](https://github.com/StepicOrg/stepik-ios/pull/335)
+* Fixed message when there is no attempts left [#339](https://github.com/StepicOrg/stepik-ios/pull/339)
+## Exam
+* Theory lessons list [#332](https://github.com/StepicOrg/stepik-ios/pull/332)
+* Theory lessons [#338](https://github.com/StepicOrg/stepik-ios/pull/338)
+
 # Release 1.64 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/26?closed=1)
 ## Main & Common
 * New downloader in Section, Unit & Downloads controllers [#334](https://github.com/StepicOrg/stepik-ios/pull/334)
