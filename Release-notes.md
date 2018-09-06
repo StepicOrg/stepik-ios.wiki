@@ -1,3 +1,12 @@
+# Release 1.67 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/28?closed=1)
+## Main & Common
+* Stories improvements [#358](https://github.com/StepicOrg/stepik-ios/pull/358)
+* Staff mode [#360](https://github.com/StepicOrg/stepik-ios/pull/360)
+* Infrastructure for A/B tests [#357](https://github.com/StepicOrg/stepik-ios/pull/357)
+## Exam
+* Redesign tasks [#353](https://github.com/StepicOrg/stepik-ios/pull/353), [#354](https://github.com/StepicOrg/stepik-ios/pull/354), [#351](https://github.com/StepicOrg/stepik-ios/pull/351)
+* Adaptive reactions [#348](https://github.com/StepicOrg/stepik-ios/pull/348)
+
 # Release 1.66 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/28?closed=1)
 ## Main & Common
 * Stories [#341](https://github.com/StepicOrg/stepik-ios/pull/341)
