@@ -4,7 +4,7 @@
 * Deeplink Router [#363](https://github.com/StepicOrg/stepik-ios/pull/363)
 * Infrastructure for A/B tests [#364](https://github.com/StepicOrg/stepik-ios/pull/364)
 ## Exam
-* Integrate Amplitude [#3365](https://github.com/StepicOrg/stepik-ios/pull/353), [#354](https://github.com/StepicOrg/stepik-ios/pull/354), [#351](https://github.com/StepicOrg/stepik-ios/pull/351)
+* Integrate Amplitude [#365](https://github.com/StepicOrg/stepik-ios/pull/365)
 
 # Release 1.67 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/29?closed=1)
 ## Main & Common
