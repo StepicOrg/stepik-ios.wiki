@@ -1,4 +1,12 @@
-# Release 1.67 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/28?closed=1)
+# Release 1.68 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/30?closed=1)
+## Main & Common
+* Story analytics [#362](https://github.com/StepicOrg/stepik-ios/pull/362)
+* Deeplink Router [#363](https://github.com/StepicOrg/stepik-ios/pull/363)
+* Infrastructure for A/B tests [#364](https://github.com/StepicOrg/stepik-ios/pull/364)
+## Exam
+* Integrate Amplitude [#3365](https://github.com/StepicOrg/stepik-ios/pull/353), [#354](https://github.com/StepicOrg/stepik-ios/pull/354), [#351](https://github.com/StepicOrg/stepik-ios/pull/351)
+
+# Release 1.67 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/29?closed=1)
 ## Main & Common
 * Stories improvements [#358](https://github.com/StepicOrg/stepik-ios/pull/358)
 * Staff mode [#360](https://github.com/StepicOrg/stepik-ios/pull/360)
