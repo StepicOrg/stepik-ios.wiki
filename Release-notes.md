@@ -1,3 +1,13 @@
+# Release 1.69 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/31?closed=1)
+## Main & Common
+* Profile sharing [#375](https://github.com/StepicOrg/stepik-ios/pull/375)
+* Kotlin Playground fix [#376](https://github.com/StepicOrg/stepik-ios/pull/376)
+* New Explore & Home [#355](https://github.com/StepicOrg/stepik-ios/pull/355)
+## Exam
+* Add topic description [#369](https://github.com/StepicOrg/stepik-ios/pull/369)
+* Steps offline mode [#371](https://github.com/StepicOrg/stepik-ios/pull/371)
+* Time to complete [#370](https://github.com/StepicOrg/stepik-ios/pull/370)
+
 # Release 1.68 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/30?closed=1)
 ## Main & Common
 * Story analytics [#362](https://github.com/StepicOrg/stepik-ios/pull/362)
