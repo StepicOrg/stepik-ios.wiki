@@ -1,3 +1,11 @@
+# Release 1.70 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/32?closed=1)
+## Main & Common
+* Fixed landscape for Explore & Home screens [#383](https://github.com/StepicOrg/stepik-ios/pull/383)
+* Removed social auth A/B [#385](https://github.com/StepicOrg/stepik-ios/pull/385)
+* Added auth after onboarding A/B [#386](https://github.com/StepicOrg/stepik-ios/pull/386)
+* Fixed crash in navigation controller [#387](https://github.com/StepicOrg/stepik-ios/pull/387)
+* Notifications service [#382](https://github.com/StepicOrg/stepik-ios/pull/382)
+
 # Release 1.69 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/31?closed=1)
 ## Main & Common
 * Profile sharing [#375](https://github.com/StepicOrg/stepik-ios/pull/375)
