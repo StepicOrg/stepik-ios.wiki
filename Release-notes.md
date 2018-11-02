@@ -1,3 +1,11 @@
+# Release 1.71 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/33?closed=1)
+## Main & Common
+* Button title A/B: "Join" -> "Learn" [#392](https://github.com/StepicOrg/stepik-ios/pull/392)
+* Minor fixes [#393](https://github.com/StepicOrg/stepik-ios/pull/393)
+* Fix search results [#391](https://github.com/StepicOrg/stepik-ios/pull/391)
+* Notifications registration services [#394](https://github.com/StepicOrg/stepik-ios/pull/394)
+* New icon [#397](https://github.com/StepicOrg/stepik-ios/pull/397)
+
 # Release 1.70 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/32?closed=1)
 ## Main & Common
 * Fixed landscape for Explore & Home screens [#383](https://github.com/StepicOrg/stepik-ios/pull/383)
