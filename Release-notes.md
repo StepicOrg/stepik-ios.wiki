@@ -1,3 +1,9 @@
+# Release 1.72 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/34?closed=1)
+## Main & Common
+* Java 9 & 11 support [#408](https://github.com/StepicOrg/stepik-ios/pull/408)
+* Branch.io integration [#409](https://github.com/StepicOrg/stepik-ios/pull/409)
+* Fixed units & sections offline mode [#412](https://github.com/StepicOrg/stepik-ios/pull/412)
+
 # Release 1.71 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/33?closed=1)
 ## Main & Common
 * Button title A/B: "Join" -> "Learn" [#392](https://github.com/StepicOrg/stepik-ios/pull/392)
