@@ -1,3 +1,12 @@
+# Release 1.73 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/35?closed=1)
+## Main & Common
+* Added from_mobile_app param [#414](https://github.com/StepicOrg/stepik-ios/pull/414)
+* Removed AppsFlyer [#417](https://github.com/StepicOrg/stepik-ios/pull/417)
+* Removed "Join" title A/B [#418](https://github.com/StepicOrg/stepik-ios/pull/418)
+* Fixed deeplink fallback [#419](https://github.com/StepicOrg/stepik-ios/pull/419)
+* Achievements popup A/B [#420](https://github.com/StepicOrg/stepik-ios/pull/420)
+* Subscribe to notifications on launch A/B [#416](https://github.com/StepicOrg/stepik-ios/pull/416)
+
 # Release 1.72 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/34?closed=1)
 ## Main & Common
 * Java 9 & 11 support [#408](https://github.com/StepicOrg/stepik-ios/pull/408)
