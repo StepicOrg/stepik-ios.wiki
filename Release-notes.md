@@ -1,3 +1,12 @@
+# Release 1.74 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/36?closed=1)
+## Main & Common
+* Notifications request after onboarding [#429](https://github.com/StepicOrg/stepik-ios/pull/429)
+* Removed achievements popup A/B [#431](https://github.com/StepicOrg/stepik-ios/pull/431)
+* Fixed notifications scheduling [#430](https://github.com/StepicOrg/stepik-ios/pull/430)
+* Fixed bug with obsolete date [#427](https://github.com/StepicOrg/stepik-ios/pull/427)
+* Repetitive retention local notifications A/B [#420](https://github.com/StepicOrg/stepik-ios/pull/428)
+* Notifications improvements [#432](https://github.com/StepicOrg/stepik-ios/pull/432)
+
 # Release 1.73 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/35?closed=1)
 ## Main & Common
 * Added from_mobile_app param [#414](https://github.com/StepicOrg/stepik-ios/pull/414)
