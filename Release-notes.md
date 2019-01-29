@@ -1,3 +1,10 @@
+# Release 1.76 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/36?closed=1)
+## Main & Common
+* New course info screen [#423](https://github.com/StepicOrg/stepik-ios/pull/423)
+
+# Release 1.75
+**Release skipped**
+
 # Release 1.74 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/36?closed=1)
 ## Main & Common
 * Notifications request after onboarding [#429](https://github.com/StepicOrg/stepik-ios/pull/429)
