@@ -1,3 +1,8 @@
+# Release 1.77 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/39?closed=1)
+## Main & Common
+* Bug fixes for "About course" module [#441](https://github.com/StepicOrg/stepik-ios/pull/441)
+* Progress updates for active modules [#440](https://github.com/StepicOrg/stepik-ios/pull/440)
+
 # Release 1.76 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/38?closed=1)
 ## Main & Common
 * New course info screen [#423](https://github.com/StepicOrg/stepik-ios/pull/423)
