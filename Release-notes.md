@@ -1,3 +1,13 @@
+# Release 1.78 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/40?closed=1)
+## Main & Common
+* Fixed Stories bugs [#443](https://github.com/StepicOrg/stepik-ios/pull/443)
+* Finished retention notifications A/B [#444](https://github.com/StepicOrg/stepik-ios/pull/444)
+* Course reviews [#446](https://github.com/StepicOrg/stepik-ios/pull/446)
+* Improved unit navigation [#448](https://github.com/StepicOrg/stepik-ios/pull/448)
+* New WYSIWYG support [#449](https://github.com/StepicOrg/stepik-ios/pull/449)
+* Stories UI improvements [#451](https://github.com/StepicOrg/stepik-ios/pull/451)
+* Fixed syllabus bugs [#452](https://github.com/StepicOrg/stepik-ios/pull/452)
+
 # Release 1.77 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/39?closed=1)
 ## Main & Common
 * Bug fixes for "About course" module [#441](https://github.com/StepicOrg/stepik-ios/pull/441)
