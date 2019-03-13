@@ -1,3 +1,10 @@
+# Release 1.79 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/41?closed=1)
+## Main & Common
+* Refactored StyledNavigationController [#454](https://github.com/StepicOrg/stepik-ios/pull/454)
+* Unit context for lessons opened by deeplink [#456](https://github.com/StepicOrg/stepik-ios/pull/456)
+* New modules refactoring [#459](https://github.com/StepicOrg/stepik-ios/pull/459)
+* 1.79 analytics [#455](https://github.com/StepicOrg/stepik-ios/pull/455)
+
 # Release 1.78 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/40?closed=1)
 ## Main & Common
 * Fixed Stories bugs [#443](https://github.com/StepicOrg/stepik-ios/pull/443)
