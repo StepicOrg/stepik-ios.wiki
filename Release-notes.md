@@ -1,7 +1,7 @@
 # Release 1.80 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/42?closed=1)
 ## Main & Common
-* Profile edit screen [#454](https://github.com/StepicOrg/stepik-ios/pull/462)
-* Course info fixes [#456](https://github.com/StepicOrg/stepik-ios/pull/463)
+* Profile edit screen [#462](https://github.com/StepicOrg/stepik-ios/pull/462)
+* Course info fixes [#463](https://github.com/StepicOrg/stepik-ios/pull/463)
 
 # Release 1.79 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/41?closed=1)
 ## Main & Common
