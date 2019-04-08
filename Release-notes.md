@@ -1,3 +1,8 @@
+# Release 1.81 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/43?closed=1)
+## Main & Common
+* Fixed progress fetching bug [#466](https://github.com/StepicOrg/stepik-ios/pull/466)
+* Fixed bug with intro video playing on disappeared controller [#465](https://github.com/StepicOrg/stepik-ios/pull/465)
+
 # Release 1.80 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/42?closed=1)
 ## Main & Common
 * Profile edit screen [#462](https://github.com/StepicOrg/stepik-ios/pull/462)
