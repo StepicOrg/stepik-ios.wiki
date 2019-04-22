@@ -1,3 +1,9 @@
+# Release 1.82 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/44?closed=1)
+## Main & Common
+* Migrated to Swift 4.2 [#468](https://github.com/StepicOrg/stepik-ios/pull/468)
+* Fixed "Certificate" block in course info [#471](https://github.com/StepicOrg/stepik-ios/pull/471)
+* Search improvements [#469](https://github.com/StepicOrg/stepik-ios/pull/469)
+
 # Release 1.81 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/43?closed=1)
 ## Main & Common
 * Fixed progress fetching bug [#466](https://github.com/StepicOrg/stepik-ios/pull/466)
