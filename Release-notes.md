@@ -1,3 +1,8 @@
+# Release 1.83 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/45?closed=1)
+## Main & Common
+* Fixed audio control [#474](https://github.com/StepicOrg/stepik-ios/pull/474)
+* Open paid courses in web view [#475](https://github.com/StepicOrg/stepik-ios/pull/475)
+
 # Release 1.82 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/44?closed=1)
 ## Main & Common
 * Migrated to Swift 4.2 [#468](https://github.com/StepicOrg/stepik-ios/pull/468)
