@@ -1,3 +1,12 @@
+# Release 1.84 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/46?closed=1)
+## Main & Common
+* New lesson container [#477](https://github.com/StepicOrg/stepik-ios/pull/477)
+
+# Release 1.83 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/45?closed=1)
+## Main & Common
+* Fixed audio control [#474](https://github.com/StepicOrg/stepik-ios/pull/474)
+* Open paid courses in web view [#475](https://github.com/StepicOrg/stepik-ios/pull/475)
+
 # Release 1.83 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/45?closed=1)
 ## Main & Common
 * Fixed audio control [#474](https://github.com/StepicOrg/stepik-ios/pull/474)
