@@ -1,3 +1,9 @@
+# Release 1.85 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/47?closed=1)
+## Main & Common
+* Fix "Continue course" widget progress [#479](https://github.com/StepicOrg/stepik-ios/pull/479)
+* Fix images aspect ratio [#480](https://github.com/StepicOrg/stepik-ios/pull/480)
+* Social networks in Settings [#481](https://github.com/StepicOrg/stepik-ios/pull/481)
+
 # Release 1.84 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/46?closed=1)
 ## Main & Common
 * New lesson container [#477](https://github.com/StepicOrg/stepik-ios/pull/477)
