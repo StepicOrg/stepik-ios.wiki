@@ -1,3 +1,12 @@
+# Release 1.86 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/48?closed=1)
+## Main & Common
+* Fix deep link route regular expressions [#434](https://github.com/StepicOrg/stepik-ios/pull/434)
+* Present profile on instructor click [#447](https://github.com/StepicOrg/stepik-ios/pull/447)
+* Fix double-escaping of lesson comments [#483](https://github.com/StepicOrg/stepik-ios/pull/483)
+* String & tex quizzes [#484](https://github.com/StepicOrg/stepik-ios/pull/484)
+* Update Fastlane & metadata [#485](https://github.com/StepicOrg/stepik-ios/pull/485)
+* Video download alert and analytics [#486](https://github.com/StepicOrg/stepik-ios/pull/486)
+
 # Release 1.85 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/47?closed=1)
 ## Main & Common
 * Fix "Continue course" widget progress [#479](https://github.com/StepicOrg/stepik-ios/pull/479)
