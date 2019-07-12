@@ -1,3 +1,11 @@
+# Release 1.87 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/49?closed=1)
+## Main & Common
+- Choice quiz [#488](https://github.com/StepicOrg/stepik-ios/pull/488)
+- Sort discussion comments [#489](https://github.com/StepicOrg/stepik-ios/pull/489)
+- Update current reply on data state change [#490](https://github.com/StepicOrg/stepik-ios/pull/490)
+- Refactor discussions [#491](https://github.com/StepicOrg/stepik-ios/pull/491)
+- HTML escape matching & sorting quizzes [#492](https://github.com/StepicOrg/stepik-ios/pull/492)
+- [Fix with unable to submit an empty reply for a multiple choice quiz](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2369)
 # Release 1.86 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/48?closed=1)
 ## Main & Common
 * Fix deep link route regular expressions [#434](https://github.com/StepicOrg/stepik-ios/pull/434)
