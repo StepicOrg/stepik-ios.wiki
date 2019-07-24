@@ -1,3 +1,10 @@
+# Release 1.88 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/50?closed=1)
+## Main & Common
+- Detect links inside of the quiz feedback [#495](https://github.com/StepicOrg/stepik-ios/pull/495)
+- Remove fill blanks quiz [#496](https://github.com/StepicOrg/stepik-ios/pull/496)
+- Display unit time to complete at the syllabus screen [#497](https://github.com/StepicOrg/stepik-ios/pull/497)
+- Fix request progresses with empty ids [#498](https://github.com/StepicOrg/stepik-ios/pull/498)
+- Delete obsolete targets [#499](https://github.com/StepicOrg/stepik-ios/pull/499)
 # Release 1.87 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/49?closed=1)
 ## Main & Common
 - Choice quiz [#488](https://github.com/StepicOrg/stepik-ios/pull/488)
