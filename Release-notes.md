@@ -1,3 +1,13 @@
+# Release 1.89 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/51?closed=1)
+## Main & Common
+- Code quiz & fullscreen [#493](https://github.com/StepicOrg/stepik-ios/pull/493)
+- Pluralize achievements [#501](https://github.com/StepicOrg/stepik-ios/pull/501)
+- Rename personal deadlines select time title [#502](https://github.com/StepicOrg/stepik-ios/pull/502)
+- Hide video player controls automatically [#503](https://github.com/StepicOrg/stepik-ios/pull/503)
+- Show certificates in profile [#504](https://github.com/StepicOrg/stepik-ios/pull/504)
+- Lesson info tooltip [#507](https://github.com/StepicOrg/stepik-ios/pull/507)
+- Handle certificates deep link [#507](https://github.com/StepicOrg/stepik-ios/pull/509)
+
 # Release 1.88 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/50?closed=1)
 ## Main & Common
 - Detect links inside of the quiz feedback [#495](https://github.com/StepicOrg/stepik-ios/pull/495)
@@ -5,6 +15,7 @@
 - Display unit time to complete at the syllabus screen [#497](https://github.com/StepicOrg/stepik-ios/pull/497)
 - Fix request progresses with empty ids [#498](https://github.com/StepicOrg/stepik-ios/pull/498)
 - Delete obsolete targets [#499](https://github.com/StepicOrg/stepik-ios/pull/499)
+
 # Release 1.87 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/49?closed=1)
 ## Main & Common
 - Choice quiz [#488](https://github.com/StepicOrg/stepik-ios/pull/488)
@@ -13,6 +24,7 @@
 - Refactor discussions [#491](https://github.com/StepicOrg/stepik-ios/pull/491)
 - HTML escape matching & sorting quizzes [#492](https://github.com/StepicOrg/stepik-ios/pull/492)
 - [Fix with unable to submit an empty reply for a multiple choice quiz](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2369)
+
 # Release 1.86 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/48?closed=1)
 ## Main & Common
 * Fix deep link route regular expressions [#434](https://github.com/StepicOrg/stepik-ios/pull/434)
