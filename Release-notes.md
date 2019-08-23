@@ -1,3 +1,10 @@
+# Release 1.90 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/52?closed=1)
+## Main & Common
+- Social signup without email message [#510](https://github.com/StepicOrg/stepik-ios/pull/510)
+- Sorting quiz [#511](https://github.com/StepicOrg/stepik-ios/pull/511)
+- Matching quiz [#512](https://github.com/StepicOrg/stepik-ios/pull/512)
+- Fix deep link routing [#513](https://github.com/StepicOrg/stepik-ios/pull/513)
+
 # Release 1.89 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/51?closed=1)
 ## Main & Common
 - Code quiz & fullscreen [#493](https://github.com/StepicOrg/stepik-ios/pull/493)
