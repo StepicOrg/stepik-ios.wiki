@@ -1,3 +1,9 @@
+# Release 1.90 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/53?closed=1)
+## Main & Common
+- Fix code quiz crash on copy and paste [#515](https://github.com/StepicOrg/stepik-ios/pull/515)
+- Fix crash on lesson navigation [#516](https://github.com/StepicOrg/stepik-ios/pull/516)
+- Improve course continue learning [#517](https://github.com/StepicOrg/stepik-ios/pull/517)
+
 # Release 1.90 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/52?closed=1)
 ## Main & Common
 - Social signup without email message [#510](https://github.com/StepicOrg/stepik-ios/pull/510)
