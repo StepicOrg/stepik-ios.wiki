@@ -1,4 +1,14 @@
-# Release 1.90 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/53?closed=1)
+# Release 1.94 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/54?closed=1)
+## Main & Common
+- Remove animation attribute [#519](https://github.com/StepicOrg/stepik-ios/pull/519)
+- Setup code coverage reporting [#520](https://github.com/StepicOrg/stepik-ios/pull/520)
+- Next step button [#521](https://github.com/StepicOrg/stepik-ios/pull/521)
+- Course score/cost progress [#522](https://github.com/StepicOrg/stepik-ios/pull/522)
+- Auto select programming language for code quiz  [#523](https://github.com/StepicOrg/stepik-ios/pull/523)
+- SQL quiz [#524](https://github.com/StepicOrg/stepik-ios/pull/524)
+- Course list pagination [#525](https://github.com/StepicOrg/stepik-ios/pull/525)
+
+# Release 1.91 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/53?closed=1)
 ## Main & Common
 - Fix code quiz crash on copy and paste [#515](https://github.com/StepicOrg/stepik-ios/pull/515)
 - Fix crash on lesson navigation [#516](https://github.com/StepicOrg/stepik-ios/pull/516)
