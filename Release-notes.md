@@ -1,3 +1,8 @@
+# Release 1.95 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/55?closed=1)
+## Main & Common
+- KaTeX [#527](https://github.com/StepicOrg/stepik-ios/pull/527)
+- Step content font size settings [#528](https://github.com/StepicOrg/stepik-ios/pull/528)
+
 # Release 1.94 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/54?closed=1)
 ## Main & Common
 - Remove animation attribute [#519](https://github.com/StepicOrg/stepik-ios/pull/519)
