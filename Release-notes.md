@@ -1,3 +1,9 @@
+# Release 1.95.1
+## Main & Common
+- Revert usage of KaTeX [commit](https://github.com/StepicOrg/stepik-ios/pull/532/commits/d8bc8e66d8d2af68e6c8c316fcaf2f48edc40dda)
+- Fix crash `ModalOrPushStackRouter` on `openWeb(path:, from:)` [commit](https://github.com/StepicOrg/stepik-ios/pull/532/commits/d0875ff8b0d0bb289e986d9c973a60921c123dd8)
+- Fix crash with an unbalanced call to `DispatchGroup`'s `enter()` and `leave()` for new choice quiz [commit](https://github.com/StepicOrg/stepik-ios/pull/532/commits/b621a038a111afd582ab0e1fde4a4986c963112f)
+
 # Release 1.95 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/55?closed=1)
 ## Main & Common
 - KaTeX [#527](https://github.com/StepicOrg/stepik-ios/pull/527)
