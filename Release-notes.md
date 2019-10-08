@@ -1,3 +1,12 @@
+# Release 1.96 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/56?closed=1)
+## Main & Common
+- Write course review [#531](https://github.com/StepicOrg/stepik-ios/pull/531)
+- More friendly submission wrong status [#533](https://github.com/StepicOrg/stepik-ios/pull/533)
+- Unsupported quiz [#534](https://github.com/StepicOrg/stepik-ios/pull/534)
+- Change watching video quality only on user-initiated action [#535](https://github.com/StepicOrg/stepik-ios/pull/535)
+- Polish up new quizzes [#536](https://github.com/StepicOrg/stepik-ios/pull/536)
+- New lesson on all devices and iOS versions [#537](https://github.com/StepicOrg/stepik-ios/pull/537)
+
 # Release 1.95.1
 ## Main & Common
 - Revert usage of KaTeX [commit](https://github.com/StepicOrg/stepik-ios/pull/532/commits/d8bc8e66d8d2af68e6c8c316fcaf2f48edc40dda)
