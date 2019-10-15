@@ -1,3 +1,8 @@
+# Release 1.97 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/57?closed=1)
+## Main & Common
+- Display profile user id & email [#539](https://github.com/StepicOrg/stepik-ios/pull/539)
+- Refactor downloads [#540](https://github.com/StepicOrg/stepik-ios/pull/540)
+
 # Release 1.96 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/56?closed=1)
 ## Main & Common
 - Write course review [#531](https://github.com/StepicOrg/stepik-ios/pull/531)
