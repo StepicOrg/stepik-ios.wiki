@@ -1,9 +1,17 @@
+# Release 1.99 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/59?closed=1)
+## Main & Common
+- New discussions:
+	* Edit & delete comments [#544](https://github.com/StepicOrg/stepik-ios/pull/544)
+	* Select sort type mode [#545](https://github.com/StepicOrg/stepik-ios/pull/545)
+	* Relative date formatting [#546](https://github.com/StepicOrg/stepik-ios/pull/546)
+	* Like & abuse comments [#547](https://github.com/StepicOrg/stepik-ios/pull/547)
+
 # Release 1.98 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/58?closed=1)
 ## Main & Common
 - New discussions [#542](https://github.com/StepicOrg/stepik-ios/pull/542):
-	* Update list UI [#APPS-2477](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2477);
-	* Pagination: load more discussions & replies [#APPS-2484](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2484);
-	* Write or reply to a comment [#APPS-2478](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2478), [#APPS-2482](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2482).
+	* Update list UI [#APPS-2477](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2477)
+	* Pagination: load more discussions & replies [#APPS-2484](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2484)
+	* Write or reply to a comment [#APPS-2478](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2478), [#APPS-2482](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2482)
 
 # Release 1.97 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/57?closed=1)
 ## Main & Common
