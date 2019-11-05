@@ -1,3 +1,6 @@
+# Release 1.100 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/60?closed=1)
+- Add LaTeX support for NewDiscussions [#549](https://github.com/StepicOrg/stepik-ios/pull/549)
+
 # Release 1.99 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/59?closed=1)
 ## Main & Common
 - New discussions:
