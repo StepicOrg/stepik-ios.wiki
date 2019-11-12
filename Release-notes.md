@@ -1,3 +1,12 @@
+# Release 1.101 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/61?closed=1)
+## Main & Common
+- Persist discussions sort type [#551](https://github.com/StepicOrg/stepik-ios/pull/551)
+- Display main tab bar titles [#552](https://github.com/StepicOrg/stepik-ios/pull/552)
+- Use optimized storage records query [#553](https://github.com/StepicOrg/stepik-ios/pull/553)
+- Display Video player alerts on connection error [#554](https://github.com/StepicOrg/stepik-ios/pull/554)
+- Handle discussions deep-links [#555](https://github.com/StepicOrg/stepik-ios/pull/555)
+- Update SDWebImage from 5.3.0 to 5.3.1 [#556](https://github.com/StepicOrg/stepik-ios/pull/556)
+
 # Release 1.100 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/60?closed=1)
 - Add LaTeX support for NewDiscussions [#549](https://github.com/StepicOrg/stepik-ios/pull/549)
 
