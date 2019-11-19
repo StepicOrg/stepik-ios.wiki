@@ -1,3 +1,16 @@
+# Release 1.102 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/62?closed=1)
+### Features:
+- Request confirmation on downloads delete [#560](https://github.com/StepicOrg/stepik-ios/pull/560)
+- New downloads screen [#563](https://github.com/StepicOrg/stepik-ios/pull/563)
+	* Set min value of downloaded video file size to 1 megabyte [#559](https://github.com/StepicOrg/stepik-ios/pull/559)
+
+### Enhancements:
+- Refactor syllabus downloads [#558](https://github.com/StepicOrg/stepik-ios/pull/558)
+- Update Firebase from 6.12.0 to 6.13.0 [#561](https://github.com/StepicOrg/stepik-ios/pull/561)
+
+### Bug Fixes:
+- Fix crash on discussion deep link [#562](https://github.com/StepicOrg/stepik-ios/pull/562)
+
 # Release 1.101 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/61?closed=1)
 ## Main & Common
 - Persist discussions sort type [#551](https://github.com/StepicOrg/stepik-ios/pull/551)
