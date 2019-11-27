@@ -1,3 +1,19 @@
+# Release 1.103 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/63?closed=1)
+### Features:
+- Edit step text [#564](https://github.com/StepicOrg/stepik-ios/pull/564)-
+- Auto-scrolling for wide HTML content [#571](https://github.com/StepicOrg/stepik-ios/pull/571)
+- Copy comment's text to the pasteboard [#572](https://github.com/StepicOrg/stepik-ios/pull/572)
+- Discussions handle click on LaTeX [#573](https://github.com/StepicOrg/stepik-ios/pull/573)
+
+### Enhancements:
+- New discussions fixes [#566](https://github.com/StepicOrg/stepik-ios/pull/566)
+- Update SDWebImage from 5.3.1 to 5.3.2 [#567](https://github.com/StepicOrg/stepik-ios/pull/567)
+- Edit step analytics [#569](https://github.com/StepicOrg/stepik-ios/pull/569)
+- Course reviews analytics [#570](https://github.com/StepicOrg/stepik-ios/pull/570)
+
+### Bug Fixes:
+- Fix code editor autocomplete [#568](https://github.com/StepicOrg/stepik-ios/pull/568)
+
 # Release 1.102 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/62?closed=1)
 ### Features:
 - Request confirmation on downloads delete [#560](https://github.com/StepicOrg/stepik-ios/pull/560)
