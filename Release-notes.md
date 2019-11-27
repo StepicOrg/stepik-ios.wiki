@@ -1,6 +1,6 @@
 # Release 1.103 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/63?closed=1)
 ### Features:
-- Edit step text [#564](https://github.com/StepicOrg/stepik-ios/pull/564)-
+- Edit step text [#564](https://github.com/StepicOrg/stepik-ios/pull/564)
 - Auto-scrolling for wide HTML content [#571](https://github.com/StepicOrg/stepik-ios/pull/571)
 - Copy comment's text to the pasteboard [#572](https://github.com/StepicOrg/stepik-ios/pull/572)
 - Discussions handle click on LaTeX [#573](https://github.com/StepicOrg/stepik-ios/pull/573)
