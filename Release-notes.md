@@ -1,5 +1,5 @@
 # Hotfix 1.103.1
-- Fix freeAnswer/math/sorting/matching quizzes presentation [#579](https://github.com/StepicOrg/stepik-ios/pull/579).
+- Fix freeAnswer/math/sorting/matching quizzes presentation [#579](https://github.com/StepicOrg/stepik-ios/pull/579)
 
 # Release 1.103 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/63?closed=1)
 ### Features:
