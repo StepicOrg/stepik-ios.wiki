@@ -1,3 +1,17 @@
+# Release 1.104 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/64?closed=1)
+### Features:
+- Display step statistics [#581](https://github.com/StepicOrg/stepik-ios/pull/581)
+
+### Enhancements:
+- Syllabus downloads enhancements [#578](https://github.com/StepicOrg/stepik-ios/pull/578):
+	* Update download's button start icon [#576](https://github.com/StepicOrg/stepik-ios/pull/576)
+	* Text steps as downloadable content [#577](https://github.com/StepicOrg/stepik-ios/pull/577)
+	* Display downloaded content size [#580](https://github.com/StepicOrg/stepik-ios/pull/580)
+	* Support cached state in header [#582](https://github.com/StepicOrg/stepik-ios/pull/582)
+
+### Bug Fixes:
+- Fix crash on discussions sort type update when discussion proxy doesn't exist [#575](https://github.com/StepicOrg/stepik-ios/pull/575)
+
 # Hotfix 1.103.1
 - Fix freeAnswer/math/sorting/matching quizzes presentation [#579](https://github.com/StepicOrg/stepik-ios/pull/579)
 
