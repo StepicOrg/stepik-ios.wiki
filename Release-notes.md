@@ -1,3 +1,15 @@
+# Release 1.105 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/65?closed=1)
+### Features:
+- Discount policy #589
+
+### Enhancements:
+- Update SwiftLint from 0.37.0 to 0.38.0 #585
+- Update SDWebImage from 5.3.3 to 5.4.0 #587
+- Continue learning after authorization from course info #588
+
+### Bug Fixes:
+- None
+
 # Release 1.104 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/64?closed=1)
 ### Features:
 - Display step statistics [#581](https://github.com/StepicOrg/stepik-ios/pull/581)
