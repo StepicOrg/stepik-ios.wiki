@@ -1,6 +1,6 @@
 # Release 1.105 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/65?closed=1)
 ### Features:
-- Dispaly discounting policy [#589](https://github.com/StepicOrg/stepik-ios/pull/589)
+- Display discounting policy [#589](https://github.com/StepicOrg/stepik-ios/pull/589)
 
 ### Enhancements:
 - Update SwiftLint from 0.37.0 to 0.38.0 [#585](https://github.com/StepicOrg/stepik-ios/pull/585)
