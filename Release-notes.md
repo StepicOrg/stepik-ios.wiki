@@ -1,6 +1,6 @@
 # Release 1.106 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/66?closed=1)
 ### Features:
-- Add support for iOS 13 [#586](https://github.com/StepicOrg/stepik-ios/pull/586)
+- iOS 13 support [#586](https://github.com/StepicOrg/stepik-ios/pull/586)
 - Copy stripped text out of HTML in discussions [#593](https://github.com/StepicOrg/stepik-ios/pull/593)
 - Display section requirements [#597](https://github.com/StepicOrg/stepik-ios/pull/597)
 - Change video player's fill mode [#598](https://github.com/StepicOrg/stepik-ios/pull/598)
