@@ -1,3 +1,19 @@
+# Release 1.106 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/66?closed=1)
+### Features:
+- Add support for iOS 13 [#586](https://github.com/StepicOrg/stepik-ios/pull/586)
+- Copy stripped text out of HTML in discussions [#593](https://github.com/StepicOrg/stepik-ios/pull/593)
+- Display section requirements [#597](https://github.com/StepicOrg/stepik-ios/pull/597)
+- Change video player's fill mode [#598](https://github.com/StepicOrg/stepik-ios/pull/598)
+
+### Enhancements:
+- Migrate to Swift 5 [#599](https://github.com/StepicOrg/stepik-ios/pull/599)
+
+### Bug Fixes:
+- Fix DownloadControlView circle rotation animation freezes [#590](https://github.com/StepicOrg/stepik-ios/pull/590)
+- Fix code badge not being visible in fullscreen code quiz [#594](https://github.com/StepicOrg/stepik-ios/pull/594)
+- Fix retention notifications fire date [#595](https://github.com/StepicOrg/stepik-ios/pull/595)
+- Fix profile edit section footer height [#596](https://github.com/StepicOrg/stepik-ios/pull/596)
+
 # Release 1.105 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/65?closed=1)
 ### Features:
 - Display discounting policy [#589](https://github.com/StepicOrg/stepik-ios/pull/589)
