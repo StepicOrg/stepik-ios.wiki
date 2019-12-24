@@ -1,3 +1,20 @@
+# Release 1.107 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/67?closed=1)
+### Features:
+- Update peer review feedback title [#610](https://github.com/StepicOrg/stepik-ios/pull/610)
+- Delete all content via settings [#611](https://github.com/StepicOrg/stepik-ios/pull/611)
+- Autoplay next step [#612](https://github.com/StepicOrg/stepik-ios/pull/612)
+
+### Enhancements:
+- Bump excon from 0.69.1 to 0.71.0 [#600](https://github.com/StepicOrg/stepik-ios/pull/600)
+- Bump bundler from 2.0.2 to 2.1.0 [#602](https://github.com/StepicOrg/stepik-ios/pull/602)
+- Bump fastlane minimum requirement version from 2.134.0 to 2.137.0 [#603](https://github.com/StepicOrg/stepik-ios/pull/603)
+- Bump Atributika from 4.9.0 to 4.9.1 [#604](https://github.com/StepicOrg/stepik-ios/pull/604)
+- Bump Firebase from 6.13.0 to 6.14.0 [#608](https://github.com/StepicOrg/stepik-ios/pull/608)
+- Bump fastlane from 2.137.0 to 2.138.0 [#609](https://github.com/StepicOrg/stepik-ios/pull/609)
+
+### Bug Fixes:
+- Fix personal deadlines tooltip visibility [#605](https://github.com/StepicOrg/stepik-ios/pull/605)
+
 # Release 1.106 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/66?closed=1)
 ### Features:
 - iOS 13 support [#586](https://github.com/StepicOrg/stepik-ios/pull/586)
