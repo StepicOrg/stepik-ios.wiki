@@ -1,3 +1,15 @@
+# Release 1.108 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/68?closed=1)
+### Features:
+- Disable HTML tags escaping for matching and sorting quizzes [#615](https://github.com/StepicOrg/stepik-ios/pull/615)
+- Support X series devices in pins map view [#619](https://github.com/StepicOrg/stepik-ios/pull/619)
+- Display certificate not issuing message [#620](https://github.com/StepicOrg/stepik-ios/pull/620)
+
+### Enhancements:
+- Course info's networking enhancements on bad internet connection [#616](https://github.com/StepicOrg/stepik-ios/pull/616)
+
+### Bug Fixes:
+- Fix an issue with not visible choices in adaptive mode on iOS 13 devices. [#618](https://github.com/StepicOrg/stepik-ios/pull/618)
+
 # Release 1.107 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/67?closed=1)
 ### Features:
 - Update peer review feedback title [#610](https://github.com/StepicOrg/stepik-ios/pull/610)
