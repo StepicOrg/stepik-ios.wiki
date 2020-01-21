@@ -1,1 +1,1 @@
-<p align="center"><a href="https://apps.apple.com/app/stepik-best-online-courses/id1064581926"><img src="https://raw.githubusercontent.com/StepicOrg/stepik-ios/master/images/app-store-badge.png" width="250" /></a></p>
+<p align="left"><a href="https://apps.apple.com/app/stepik-best-online-courses/id1064581926"><img src="https://raw.githubusercontent.com/StepicOrg/stepik-ios/master/images/app-store-badge.png" /></a></p>
