@@ -1,3 +1,3 @@
 # Index
-- [Release notes](https://github.com/StepicOrg/stepik-ios/wiki/Release-notes)
+- [Release Notes](https://github.com/StepicOrg/stepik-ios/wiki/Release-notes)
 
