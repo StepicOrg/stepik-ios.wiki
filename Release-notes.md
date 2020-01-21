@@ -1,3 +1,26 @@
+# Release 1.109 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/69?closed=1)
+### Features:
+- A/B testing course about text [#622](https://github.com/StepicOrg/stepik-ios/pull/622)
+- New application settings [#623](https://github.com/StepicOrg/stepik-ios/pull/623)
+- Dark mode analytics [#625](https://github.com/StepicOrg/stepik-ios/pull/625)
+
+### Enhancements:
+- Bumps [#617](https://github.com/StepicOrg/stepik-ios/pull/617):
+	- [Atributika](https://github.com/psharanda/Atributika) from 4.9.1 to 4.9.4
+	- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.4.0 to 5.4.2
+	- [Nimble](https://github.com/Quick/Nimble) from 8.0.4 to 8.0.5
+	- [SwiftLint](https://github.com/realm/SwiftLint) from 0.38.0 to 0.38.2
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.138.0 to 2.140.0
+	- [bundler](https://github.com/bundler/bundler) from 2.1.0 to 2.1.4
+- Enables new linter rules [#617](https://github.com/StepicOrg/stepik-ios/pull/617):
+	- `enum_case_associated_value_count`
+	- `optional_enum_case_matching`
+	- `prefer_self_type_over_type_of_self`
+	- `file_name_no_space`
+
+### Bug Fixes:
+- None
+
 # Release 1.108 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/68?closed=1)
 ### Features:
 - Disable HTML tags escaping for matching and sorting quizzes [#615](https://github.com/StepicOrg/stepik-ios/pull/615)
