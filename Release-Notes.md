@@ -1,3 +1,18 @@
+# Release 1.110 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/70?closed=1)
+### Features:
+- Image caching in steps [#630](https://github.com/StepicOrg/stepik-ios/pull/630)
+- Code editor's line number highlighting [#631](https://github.com/StepicOrg/stepik-ios/pull/631)
+- View the solution (submission) [#632](https://github.com/StepicOrg/stepik-ios/pull/632)
+
+### Enhancements:
+- Bumps [#624](https://github.com/StepicOrg/stepik-ios/pull/624):
+	- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.4.2 to 5.5.1
+	- [PromiseKit](https://github.com/mxcl/PromiseKit) from 6.12.0 to 6.13.0
+	- [DeviceKit](https://github.com/devicekit/DeviceKit) from 2.3.0 to 3.0.0
+
+### Bug Fixes:
+- Fix crash on getting a current token from code text [#631](https://github.com/StepicOrg/stepik-ios/pull/631)
+
 # Release 1.109 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/69?closed=1)
 ### Features:
 - A/B testing course about text [#622](https://github.com/StepicOrg/stepik-ios/pull/622)
