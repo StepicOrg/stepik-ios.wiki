@@ -1,3 +1,20 @@
+# Release 1.111 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/71?closed=1)
+### Features:
+- Remove about course A/B [#634](https://github.com/StepicOrg/stepik-ios/pull/634)
+- Continue playback after video quality changed [#635](https://github.com/StepicOrg/stepik-ios/pull/635)
+- Solutions forum [#639](https://github.com/StepicOrg/stepik-ios/pull/639)
+- A/B explore search bar style [#640](https://github.com/StepicOrg/stepik-ios/pull/640)
+- Course progress with points [#641](https://github.com/StepicOrg/stepik-ios/pull/641)
+
+### Enhancements:
+- Bumps [#624](https://github.com/StepicOrg/stepik-ios/pull/636):
+	- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.5.1 to 5.5.2
+	- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.0 to 5.6.1
+	- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.8.2 to 3.9.2
+
+### Bug Fixes:
+- None
+
 # Release 1.110 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/70?closed=1)
 ### Features:
 - Image caching in steps [#630](https://github.com/StepicOrg/stepik-ios/pull/630)
