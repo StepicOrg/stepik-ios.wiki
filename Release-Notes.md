@@ -1,3 +1,21 @@
+# Release 1.112 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/72?closed=1)
+### Features:
+- Submissions list [#646](https://github.com/StepicOrg/stepik-ios/pull/646)
+- Handle exam on continue learning and deep link [#649](https://github.com/StepicOrg/stepik-ios/pull/649)
+- Post solutions [#652](https://github.com/StepicOrg/stepik-ios/pull/652)
+
+### Enhancements:
+- Remove IT.Mail.Ru auth provider [#645](https://github.com/StepicOrg/stepik-ios/pull/645)
+- Bumps [#650](https://github.com/StepicOrg/stepik-ios/pull/650):
+	- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.1 to 5.6.4
+	- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.9.2 to 3.9.4
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.140.0 to 2.141.0
+
+### Bug Fixes:
+- Show error placeholder on empty steps [#647](https://github.com/StepicOrg/stepik-ios/pull/647)
+- Handle on fail image download [#648](https://github.com/StepicOrg/stepik-ios/pull/648)
+- Synchronize Downloader's public API [#651](https://github.com/StepicOrg/stepik-ios/pull/651)
+
 # Release 1.111 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/71?closed=1)
 ### Features:
 - Remove about course A/B [#634](https://github.com/StepicOrg/stepik-ios/pull/634)
@@ -675,7 +693,7 @@
 - Completely redesigned UI
 - Removed auth and registration
 - New interactive onboarding with tutorial
-- New rating system, levels and progress
+- The new rating system, levels, and progress
 - Bug fixes and code refactoring
 - Optimized recommendations loading
 
@@ -711,13 +729,13 @@
 * Fixed bug with LaTeX pipelines
 * Fixed wrong color displaying in LaTeX
 * Updated MathJax
-* Fixed english localizations
+* Fixed English localizations
 * Added OK button for streaks
 * Fixed discussions count updating
-* Added a full size mode on image tap in step content
-* Transfered app to Stepik corporate account
+* Added a full-size mode on image tap in step content
+* Transfer app to Stepik corporate account
 * Fixed certificates -> profile tab bar displaying
-* Fixed previous lesson behavior, when there is bad connection
+* Fixed previous lesson behavior, when there is a bad connection
 * Anonymous users now proceed to "Find Courses" tab after opening the app
 
 
@@ -727,7 +745,7 @@
 * Removed steps retain cycle
 * Removed annoying choice quiz resizes without LaTeX
 * Removed annoying hint resizing without LaTeX
-* Fixed login screen not disappearing bug (caused by retain cycle)
+* Fixed login screen not disappearing bug (caused by retaining cycle)
 * Fixed mixpanel parameters upload
 * Fixed video step appearance analytics
 * Fixed search connection error bug
@@ -747,12 +765,12 @@
 
 # Release 1.31 (released 12.04.2017)
 * Added nice streak view & notifications
-* Added contents navigation in lesson
-* Added progresses for sections
+* Added contents navigation in the lesson
+* Added progress for sections
 * Now displaying LaTeX formulas in '\[' '\]' tags
 * Added ability to change main navigation color (inside)
 * Fixed bug when local notifications were incorrectly displayed
-* Added fastlane for further CI integration
+* Added Fastlane for further CI integration
 * Analytics for step types & login 
 * Removed duplicate quality in downloaded videos
 * Fixed layout bug for sign up on small screen landscape
@@ -774,11 +792,11 @@
 * Added "Learn" button to Course overview
 * Merged logout for token 401 refresh error
 * Empty Sections & Units download is correct now
-* Fixed bug when courses with null progresses were not displayed
+* Fixed bug when courses with null progress were not displayed
 
 
 # Release 1.29 (released 14.03.2017)
-* Fixed anonymous streaks behaviour in preferences & in submissions
+* Fixed anonymous streaks behavior in preferences & submissions
 * Fixed bug with wrong search results
 * Added new explore 
 * Removed MagicalRecord from User model to provide AppleTV code reusability
@@ -792,28 +810,28 @@
 # Release 1.28
 * Fixed video layout in first/last step
 * Added FillBlanks quiz (no LaTeX support)
-* Added svg support for profile photos
+* Added SVG support for profile photos
 
 # Release 1.27
 * Fixed no video in step crash
-* Fixed multiple course join via logout crash APPS-853
+* Fixed multiple courses join via logout crash APPS-853
 * Added matching quiz
-* Fixed crash when user has no courses
+* Fixed crash when a user has no courses
 * Added analytics for bad token refreshes
 * Added Yandex Mobile Metrica & Mixpanel 
 
 # Release 1.25
 * Fixed analytics for streak notifications
 * Fixed streaks behavior for disabled notifications (user behavior handling after the return from the preferences)
-* Fixed default streaks time on picker (either 20-21 or the one chosen by the user)
-* Fixed multiple course join bug
-* Changed Wrong Answer behavior in text quizzes - now the red highlight disappears when user begins editing
-* Fixed course downloading crash when pressed on refresh button on the main courses screen
+* Fixed default streaks time on picker (either 20-21 or the one is chosen by the user)
+* Fixed multiple courses join a bug
+* Changed Wrong Answer behavior in text quizzes - now the red highlight disappears when the user begins editing
+* Fixed course downloading crash when pressed on the refresh button on the main courses screen
 
 # Release 1.24
 * Added apple watch app
 * Fixed 'open exam' bug
-* Fixed logout bug when 'solve on website' is pressed
+* Fixed logout bug when 'solve on the website is pressed
 * Fixed jumping password
 
 # Release 1.23
@@ -824,7 +842,7 @@
 
 # Release 1.22
 * Fixed encoding issues in quizzes
-* Added vk & fb native login
+* Added vk & FB native login
 * Added some anonymous user analytics
 * Added streak notification support [not released this time]
 
@@ -879,7 +897,7 @@
  * Images
  * Likes/Abuse
  * Links
- * Displaying information about the quantity of discussions/replies needed to load
+ * Displaying information about the number of discussions/replies needed to load
 * Updating progress on lessons screen
 * Added possibility to enter lesson when it is loading
 
@@ -923,16 +941,16 @@
 * New units UI, which shows progress bars
 * Some placeholders for units & sections, removed red annoying error messages when they are not needed
 * Fixed quizzes bugs:
- * Bug, when teacher or stuff could not send submission
+ * Bug, when a teacher or staff could not send submission
  * Bug with a free answer encoding
-* Some changes in course information screen
+* Some changes in the course information screen
 * Text Fields on login and registration screens now have correct autocapitalization and autocorrection mode
 * Now when you either enroll or unenroll to any course. it appears/disappears in myCourses automatically, without any refresh needed.
-* Inside: database new version migration, that can possibly cause a longer launch in the first time
+* Inside: database new version migration, that can cause a longer launch in the first time
 
 # Release 1.2
 * Quizzes
- * Multiple Choice (both checkboxes and radiobuttons)
+ * Multiple Choice (both checkboxes and radio buttons)
  * String
  * Math
  * Number
