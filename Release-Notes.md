@@ -1,3 +1,18 @@
+# Release 1.113 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/73?closed=1)
+### Features:
+- Cosmetics improvements of the video player and lesson container [#654](https://github.com/StepicOrg/stepik-ios/pull/654)
+- Remove A/B `explore_search_bar_style` [#657](https://github.com/StepicOrg/stepik-ios/pull/657)
+- Add A/B `course_list_see_all_text` [#658](https://github.com/StepicOrg/stepik-ios/pull/658)
+- Reply to solutions [#659](https://github.com/StepicOrg/stepik-ios/pull/659)
+
+### Enhancements:
+- Bumps [#655](https://github.com/StepicOrg/stepik-ios/pull/655):
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from from 6.14.0 to 6.17.0
+	- [SwiftLint](https://github.com/realm/SwiftLint) from 0.38.2 to 0.39.1
+
+### Bug Fixes:
+- None
+
 # Release 1.112 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/72?closed=1)
 ### Features:
 - Submissions list [#646](https://github.com/StepicOrg/stepik-ios/pull/646)
