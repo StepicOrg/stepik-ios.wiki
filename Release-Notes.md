@@ -1,3 +1,14 @@
+# Release 1.114 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/74?closed=1)
+### Features:
+- Contact app support [#661](https://github.com/StepicOrg/stepik-ios/pull/661)
+- Run code [#662](https://github.com/StepicOrg/stepik-ios/pull/662)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.113 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/73?closed=1)
 ### Features:
 - Cosmetics improvements of the video player and lesson container [#654](https://github.com/StepicOrg/stepik-ios/pull/654)
