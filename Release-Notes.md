@@ -1,3 +1,15 @@
+# Release 1.115 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/75?closed=1)
+### Features:
+- Attempts caching [#664](https://github.com/StepicOrg/stepik-ios/pull/664)
+- Fetch sections in syllabus silently [#665](https://github.com/StepicOrg/stepik-ios/pull/665)
+- Visualize section enabled appearance [#666](https://github.com/StepicOrg/stepik-ios/pull/666)
+
+### Enhancements:
+- Migrate `match_scheme` to Google Cloud Storage
+
+### Bug Fixes:
+- Fix viewing solution overwrites current user code [#667](https://github.com/StepicOrg/stepik-ios/pull/667)
+
 # Release 1.114 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/74?closed=1)
 ### Features:
 - Contact app support [#661](https://github.com/StepicOrg/stepik-ios/pull/661)
