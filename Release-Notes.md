@@ -1,3 +1,20 @@
+# Release 1.116 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/76?closed=1)
+### Features:
+- Index courses in Spotlight [#672](https://github.com/StepicOrg/stepik-ios/pull/672)
+- Use cellular data for downloads [#673](https://github.com/StepicOrg/stepik-ios/pull/673)
+- VoiceOver support for video steps [#675](https://github.com/StepicOrg/stepik-ios/pull/675)
+- Colors systematization [#679](https://github.com/StepicOrg/stepik-ios/pull/679)
+
+### Enhancements:
+- Bumps:
+    - cocoapods from 1.9.0 to 1.9.1 [#676](https://github.com/StepicOrg/stepik-ios/pull/676)
+    - Firebase from 6.18.0 to 6.19.0 [#677](https://github.com/StepicOrg/stepik-ios/pull/677)
+    - SDWebImage from 5.6.0 to 5.6.1 [#678](https://github.com/StepicOrg/stepik-ios/pull/678)
+
+### Bug Fixes:
+- Fixes an issue when WebView opened after successful external auth through VK app [#670](https://github.com/StepicOrg/stepik-ios/pull/670)
+- Fix profile deep link [#674](https://github.com/StepicOrg/stepik-ios/pull/674)
+
 # Release 1.115 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/75?closed=1)
 ### Features:
 - Attempts caching [#664](https://github.com/StepicOrg/stepik-ios/pull/664)
