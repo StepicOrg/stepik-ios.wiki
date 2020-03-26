@@ -1,3 +1,14 @@
+# Release 1.117 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/77?closed=1)
+### Features:
+- Migrate UIWebView to WKWebView [#681](https://github.com/StepicOrg/stepik-ios/pull/681)
+- Colors systematization legacy UI (Interface Builder) [#682](https://github.com/StepicOrg/stepik-ios/pull/682)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.116 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/76?closed=1)
 ### Features:
 - Index courses in Spotlight [#672](https://github.com/StepicOrg/stepik-ios/pull/672)
