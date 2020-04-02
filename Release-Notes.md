@@ -1,3 +1,18 @@
+# Release 1.118 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/78?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- Alamofire 5.0 Migration [#656](https://github.com/StepicOrg/stepik-ios/pull/656)
+- Bumps [#684](https://github.com/StepicOrg/stepik-ios/pull/684):
+	- [Nuke](https://github.com/kean/Nuke) from 8.3.1 to 8.4.1
+	- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.5 to 5.6.7
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.143.0 to 2.144.0
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.19.0 to 6.21.0
+
+### Bug Fixes:
+- Fix WebView height [#685](https://github.com/StepicOrg/stepik-ios/pull/685)
+
 # Release 1.117 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/77?closed=1)
 ### Features:
 - Migrate UIWebView to WKWebView [#681](https://github.com/StepicOrg/stepik-ios/pull/681)
