@@ -1,3 +1,14 @@
+# Release 1.119 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/79?closed=1)
+### Features:
+- Dark Mode [#687](https://github.com/StepicOrg/stepik-ios/pull/687)
+- Remove `course_list_see_all_text` A/B test [#687](https://github.com/StepicOrg/stepik-ios/pull/687)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.118 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/78?closed=1)
 ### Features:
 - None
