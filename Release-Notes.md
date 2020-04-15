@@ -1,3 +1,26 @@
+# Release 1.120 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/80?closed=1)
+### Features:
+- New course widget [#690](https://github.com/StepicOrg/stepik-ios/pull/690)
+- Remove text from launch screen [#691](https://github.com/StepicOrg/stepik-ios/pull/691)
+- Update link color in dark mode [#692](https://github.com/StepicOrg/stepik-ios/pull/692)
+- Automatically switch to dark code editor theme in dark mode [#693](https://github.com/StepicOrg/stepik-ios/pull/693)
+- Update table colors in dark mode [#694](https://github.com/StepicOrg/stepik-ios/pull/694)
+
+### Enhancements:
+- Bumps [#689](https://github.com/StepicOrg/stepik-ios/pull/689):
+    - [Nimble](https://github.com/Quick/Nimble) from 8.0.5 to 8.0.7
+    - [Kanna](https://github.com/tid-kijyun/Kanna) from 5.0.0 to 5.2.2
+    - [DeviceKit](https://github.com/devicekit/DeviceKit) from 3.0.0 to 3.1.0
+    - [SwiftLint](https://github.com/realm/SwiftLint) from 0.39.1 to 0.39.2
+    - [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.6.1 to 5.7.1
+    - [Alamofire](https://github.com/Alamofire/Alamofire) from 5.0.5 to 5.1.0
+    - [fastlane](https://github.com/fastlane/fastlane) from 2.144.0 to 2.145.0
+    - [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.21.0 to 6.22.0
+ - New profile services [#695](https://github.com/StepicOrg/stepik-ios/pull/695)
+
+### Bug Fixes:
+- None
+
 # Release 1.119 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/79?closed=1)
 ### Features:
 - Dark Mode [#687](https://github.com/StepicOrg/stepik-ios/pull/687)
