@@ -1,3 +1,15 @@
+# Release 1.121 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/81?closed=1)
+### Features:
+- Course buying analytics [#697](https://github.com/StepicOrg/stepik-ios/pull/697)
+- Display badges for course assistants and moderators in comments [#698](https://github.com/StepicOrg/stepik-ios/pull/698)
+- AR Quick Look [#699](https://github.com/StepicOrg/stepik-ios/pull/699)
+
+### Enhancements:
+ - None
+
+### Bug Fixes:
+- None
+
 # Release 1.120 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/80?closed=1)
 ### Features:
 - New course widget [#690](https://github.com/StepicOrg/stepik-ios/pull/690)
