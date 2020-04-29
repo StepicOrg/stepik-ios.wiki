@@ -1,3 +1,20 @@
+# Release 1.122 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/82?closed=1)
+### Features:
+- Course info user courses actions [#702](https://github.com/StepicOrg/stepik-ios/pull/702)
+- New "My Courses" screen [#703](https://github.com/StepicOrg/stepik-ios/pull/703)
+- Update GitHub logo [#APPS-2844](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-2844) [0f97e3a](https://github.com/StepicOrg/stepik-ios/pull/704/commits/0f97e3a46c9fbb1faa6892416ca3ed4eb21cb91f)
+
+### Enhancements:
+- Bumps:
+    - [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.7.1 to 5.7.3
+    - [Agrume](https://github.com/JanGorman/Agrume) from 5.6.7 to 5.6.8
+    - [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.22.0 to 6.23.0
+    - [fastlane](https://github.com/fastlane/fastlane) from 2.145.0 to 2.146.1
+
+### Bug Fixes:
+- Fix `OptionSet` conformances
+- Fix `DataBackUpdateServiceDelegate` conformances
+
 # Release 1.121 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/81?closed=1)
 ### Features:
 - Course buying analytics [#697](https://github.com/StepicOrg/stepik-ios/pull/697)
