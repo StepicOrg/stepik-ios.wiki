@@ -1,3 +1,16 @@
+# Release 1.123 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/83?closed=1)
+### Features:
+- New profile container [#709](https://github.com/StepicOrg/stepik-ios/pull/709)
+
+### Enhancements:
+- Analytics:
+	- Report user profile id to AppMetrica & FirebaseAnalytics [#705](https://github.com/StepicOrg/stepik-ios/pull/705)
+	- Submission made analytics event with extended params [#707](https://github.com/StepicOrg/stepik-ios/pull/707)
+
+### Bug Fixes:
+- Incorrect tab bar label color in dark mode [#706](https://github.com/StepicOrg/stepik-ios/pull/706)
+- Profile description [#708](https://github.com/StepicOrg/stepik-ios/pull/708)
+
 # Release 1.122 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/82?closed=1)
 ### Features:
 - Course info user courses actions [#702](https://github.com/StepicOrg/stepik-ios/pull/702)
