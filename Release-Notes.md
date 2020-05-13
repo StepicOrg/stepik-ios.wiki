@@ -1,6 +1,6 @@
 # Release 1.123 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/83?closed=1)
 ### Features:
-- New profile container [#709](https://github.com/StepicOrg/stepik-ios/pull/709)
+- None
 
 ### Enhancements:
 - Analytics:
