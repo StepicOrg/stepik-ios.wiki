@@ -1,3 +1,16 @@
+# Release 1.124 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/84?closed=1)
+### Features:
+- Course payments API [#713](https://github.com/StepicOrg/stepik-ios/pull/713)
+
+### Enhancements:
+- Analytics [#712](https://github.com/StepicOrg/stepik-ios/pull/712):
+	- Refactor analytics
+	- Remove obsolete/duplicate events from AppMetrica/FirebaseAnalytics
+	- Mirror Amplitude events to AppMetrica
+
+### Bug Fixes:
+- None
+
 # Release 1.123 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/83?closed=1)
 ### Features:
 - None
