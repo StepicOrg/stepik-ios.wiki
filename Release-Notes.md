@@ -1,3 +1,21 @@
+# Release 1.125 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/85?closed=1)
+### Features:
+- Magic links [#716](https://github.com/StepicOrg/stepik-ios/pull/716)
+- Course cards analytics [#717](https://github.com/StepicOrg/stepik-ios/pull/717)
+
+### Enhancements:
+- Bumps:
+	- [DeviceKit](https://github.com/devicekit/DeviceKit) from 3.1.0 to 3.2.0
+	- [Nimble](https://github.com/Quick/Nimble) from 8.0.7 to 8.0.9
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.23.0 to 6.25.0
+	- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.7.3 to 5.7.4
+	- [Atributika](https://github.com/psharanda/Atributika) from 4.9.5 to 4.9.7
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.146.1 to 2.148.1
+	- [Alamofire](https://github.com/Alamofire/Alamofire) from 5.1.0 to 5.2.0
+
+### Bug Fixes:
+- None
+
 # Release 1.124 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/84?closed=1)
 ### Features:
 - Course payments API [#713](https://github.com/StepicOrg/stepik-ios/pull/713)
