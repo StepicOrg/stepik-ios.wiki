@@ -1,3 +1,15 @@
+# Release 1.126 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/86?closed=1)
+### Features:
+- Update downloaded content icon [#720](https://github.com/StepicOrg/stepik-ios/pull/720)
+- Adaptive number of columns for VerticalCourseListView [#721](https://github.com/StepicOrg/stepik-ios/pull/721)
+- Adaptive number of columns for HorizontalCourseListView [#722](https://github.com/StepicOrg/stepik-ios/pull/722)
+
+### Enhancements:
+- Upgrade to the Firebase Crashlytics SDK [commit](https://github.com/StepicOrg/stepik-ios/commit/b06d5a1b9c0da7a91c3a345927cd074184e63a91)
+
+### Bug Fixes:
+- None
+
 # Release 1.125 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/85?closed=1)
 ### Features:
 - Magic links [#716](https://github.com/StepicOrg/stepik-ios/pull/716)
