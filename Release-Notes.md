@@ -1,3 +1,19 @@
+# Release 1.127 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/87?closed=1)
+### Features:
+- Handle course enrollment updates in user courses [#726](https://github.com/StepicOrg/stepik-ios/pull/726)
+- Clear app data on log out [#727](https://github.com/StepicOrg/stepik-ios/pull/727)
+- User courses persistence & update course card [#728](https://github.com/StepicOrg/stepik-ios/pull/728)
+
+### Enhancements:
+- Bumps:
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.148.1 to 2.149.1
+	- [CocoaPods](https://github.com/CocoaPods/CocoaPods) from 1.9.1 to 1.9.3
+	- [Nuke](https://github.com/kean/Nuke) from 8.4.1 to 9.1.0
+	- [Alamofire](https://github.com/Alamofire/Alamofire) from 5.2.0 to 5.2.1
+
+### Bug Fixes:
+- None
+
 # Release 1.126 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/86?closed=1)
 ### Features:
 - Update downloaded content icon [#720](https://github.com/StepicOrg/stepik-ios/pull/720)
