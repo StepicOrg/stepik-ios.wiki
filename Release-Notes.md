@@ -1,3 +1,23 @@
+# Release 1.129 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/89?closed=1)
+### Features:
+- Support mobile & iOS platform in course-lists API [#732](https://github.com/StepicOrg/stepik-ios/pull/732)
+
+### Enhancements:
+- Service for sending metrics to the Stepik API [#733](https://github.com/StepicOrg/stepik-ios/pull/733)
+
+### Bug Fixes:
+- None
+
+# Release 1.128 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/88?closed=1)
+### Features:
+- Links highlighting in the course info tab [#730](https://github.com/StepicOrg/stepik-ios/pull/730)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.127 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/87?closed=1)
 ### Features:
 - Handle course enrollment updates in user courses [#726](https://github.com/StepicOrg/stepik-ios/pull/726)
