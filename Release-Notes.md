@@ -1,3 +1,15 @@
+# Release 1.130 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/90?closed=1)
+### Features:
+- New profile [#710](https://github.com/StepicOrg/stepik-ios/pull/710)
+- In-App Purchases [#718](https://github.com/StepicOrg/stepik-ios/pull/718)
+- Sign in with Apple [#735](https://github.com/StepicOrg/stepik-ios/pull/735)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.129 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/89?closed=1)
 ### Features:
 - Support mobile & iOS platform in course-lists API [#732](https://github.com/StepicOrg/stepik-ios/pull/732)
