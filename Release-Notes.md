@@ -1,3 +1,29 @@
+# Release 1.133 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/91?closed=1)
+### Features:
+- Update popular course list filter [#741](https://github.com/StepicOrg/stepik-ios/pull/741)
+- New profile block achievements [#742](https://github.com/StepicOrg/stepik-ios/pull/742)
+- Course info tab info cosmetics [#743](https://github.com/StepicOrg/stepik-ios/pull/743)
+- New profile block certificates [#744](https://github.com/StepicOrg/stepik-ios/pull/744)
+- New profile block created courses [#745](https://github.com/StepicOrg/stepik-ios/pull/745)
+
+### Enhancements:
+- Develop & Release & Production schemes [#746](https://github.com/StepicOrg/stepik-ios/pull/746)
+- Bumps:
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.150.1 to 2.152.0
+	- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.9.4 to 3.11.1
+	- [Facebook SDK](https://github.com/facebook/facebook-ios-sdk) from 5.13.0 to 7.1.0
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.27.1 to 6.28.1
+	- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.7.4 to 5.8.4
+	- [Atributika](https://github.com/psharanda/Atributika) from 4.9.7 to 4.9.9
+	- [PromiseKit](https://github.com/mxcl/PromiseKit) from 6.13.0 to 6.13.1
+	- [Nuke](https://github.com/kean/Nuke) from 9.1.0 to 9.1.1
+	- [Nimble](https://github.com/Quick/Nimble) from 8.0.9 to 8.1.1
+	- [Quick](https://github.com/Quick/Quick) from 2.2.0 to 3.0.0
+	- [Alamofire](https://github.com/Alamofire/Alamofire) from 5.2.1 to 5.2.2
+
+### Bug Fixes:
+- Hide solve today for other user profile [#740](https://github.com/StepicOrg/stepik-ios/pull/740)
+
 # Release 1.130 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/90?closed=1)
 ### Features:
 - New profile [#710](https://github.com/StepicOrg/stepik-ios/pull/710)
