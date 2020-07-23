@@ -7,7 +7,6 @@
 - New profile block created courses [#745](https://github.com/StepicOrg/stepik-ios/pull/745)
 
 ### Enhancements:
-- Develop & Release & Production schemes [#746](https://github.com/StepicOrg/stepik-ios/pull/746)
 - Bumps:
 	- [fastlane](https://github.com/fastlane/fastlane) from 2.150.1 to 2.152.0
 	- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.9.4 to 3.11.1
