@@ -1,3 +1,16 @@
+# Release 1.134 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/92?closed=1)
+### Features:
+- Lesson title with section & unit positions [#748](https://github.com/StepicOrg/stepik-ios/pull/748)
+- New profile organization container [#750](https://github.com/StepicOrg/stepik-ios/pull/750)
+- Demo access for lessons in paid courses [#751](https://github.com/StepicOrg/stepik-ios/pull/751)
+- New profile block social profiles [#752](https://github.com/StepicOrg/stepik-ios/pull/752)
+
+### Enhancements:
+- Develop & Release & Production schemes [#746](https://github.com/StepicOrg/stepik-ios/pull/746)
+
+### Bug Fixes:
+- Fix Sign in with Google [#749](https://github.com/StepicOrg/stepik-ios/pull/749)
+
 # Release 1.133 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/91?closed=1)
 ### Features:
 - Update popular course list filter [#741](https://github.com/StepicOrg/stepik-ios/pull/741)
