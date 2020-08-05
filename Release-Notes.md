@@ -8,7 +8,7 @@
 ### Bug Fixes:
 - Show submissions alert action only for quizzes [#754](https://github.com/StepicOrg/stepik-ios/pull/754)
 - Core Data crash with establish relationship between submission and attempt [#756](https://github.com/StepicOrg/stepik-ios/pull/756)
-- Crash in DevicesAPI.delete(,headers:, success:, error:) [#757](https://github.com/StepicOrg/stepik-ios/pull/757)
+- Crash in `DevicesAPI.delete(,headers:, success:, error:)` [#757](https://github.com/StepicOrg/stepik-ios/pull/757)
 - Core Data crashes on perform fetch requests [#758](https://github.com/StepicOrg/stepik-ios/pull/758)
 - New profile fixes [#760](https://github.com/StepicOrg/stepik-ios/pull/760)
 
