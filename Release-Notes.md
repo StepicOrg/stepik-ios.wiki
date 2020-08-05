@@ -1,3 +1,17 @@
+# Release 1.135 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/93?closed=1)
+### Features:
+- Report current user profile active split test group to AppMetrica [#759](https://github.com/StepicOrg/stepik-ios/pull/759)
+
+### Enhancements:
+- Bumps [fastlane](https://github.com/fastlane/fastlane) from 2.152.0 to 2.154.0
+
+### Bug Fixes:
+- Show submissions alert action only for quizzes [#754](https://github.com/StepicOrg/stepik-ios/pull/754)
+- Core Data crash with establish relationship between submission and attempt [#756](https://github.com/StepicOrg/stepik-ios/pull/756)
+- Crash in DevicesAPI.delete(,headers:, success:, error:) [#757](https://github.com/StepicOrg/stepik-ios/pull/757)
+- Core Data crashes on perform fetch requests [#758](https://github.com/StepicOrg/stepik-ios/pull/758)
+- New profile fixes [#760](https://github.com/StepicOrg/stepik-ios/pull/760)
+
 # Release 1.134 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/92?closed=1)
 ### Features:
 - Lesson title with section & unit positions [#748](https://github.com/StepicOrg/stepik-ios/pull/748)
