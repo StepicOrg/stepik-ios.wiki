@@ -1,3 +1,14 @@
+# Release 1.136 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/94?closed=1)
+### Features:
+- Send `CatalogDisplay ` and `CatalogClick` events to metrics [#762](https://github.com/StepicOrg/stepik-ios/pull/762)
+- Support partially correct quizzes [#764](https://github.com/StepicOrg/stepik-ios/pull/764)
+
+### Enhancements:
+- Bumps [fastlane](https://github.com/fastlane/fastlane) from 2.154.0 to 2.156.0
+
+### Bug Fixes:
+- Fix send `is_vote_notifications_enabled` on profile update [#763](https://github.com/StepicOrg/stepik-ios/pull/763)
+
 # Release 1.135 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/93?closed=1)
 ### Features:
 - Report current user profile active split test group to AppMetrica [#759](https://github.com/StepicOrg/stepik-ios/pull/759)
