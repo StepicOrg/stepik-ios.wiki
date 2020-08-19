@@ -1,3 +1,21 @@
+# Release 1.137 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/95?closed=1)
+### Features:
+- Fullscreen image viewer [#766](https://github.com/StepicOrg/stepik-ios/pull/766)
+- Button try paid course for free [#767](https://github.com/StepicOrg/stepik-ios/pull/767)
+- Certificates deep link [#772](https://github.com/StepicOrg/stepik-ios/pull/772)
+
+### Enhancements:
+- Bumps:
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.28.1 to 6.30.0
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.156.0 to 2.156.1
+	- [SwiftLint](https://github.com/realm/SwiftLint) from 0.39.2 to 0.40.0
+
+### Bug Fixes:
+- Fix an incorrect number of points for steps with discounting policy [#768](https://github.com/StepicOrg/stepik-ios/pull/768)
+- Fix discussions name label constraints [#769](https://github.com/StepicOrg/stepik-ios/pull/769)
+- Fix links clicks in discussions [#770](https://github.com/StepicOrg/stepik-ios/pull/770)
+- Fallback to syllabus on continue learning error [#773](https://github.com/StepicOrg/stepik-ios/pull/773)
+
 # Release 1.136 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/94?closed=1)
 ### Features:
 - Send `CatalogDisplay ` and `CatalogClick` events to metrics [#762](https://github.com/StepicOrg/stepik-ios/pull/762)
