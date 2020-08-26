@@ -1,3 +1,13 @@
+# Release 1.138 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/96?closed=1)
+### Features:
+- New fill blanks [#775](https://github.com/StepicOrg/stepik-ios/pull/775)
+
+### Enhancements:
+- Delete legacy profile [#776](https://github.com/StepicOrg/stepik-ios/pull/776)
+
+### Bug Fixes:
+- Fix application icon badge number [#777](https://github.com/StepicOrg/stepik-ios/pull/777)
+
 # Release 1.137 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/95?closed=1)
 ### Features:
 - Fullscreen image viewer [#766](https://github.com/StepicOrg/stepik-ios/pull/766)
