@@ -1,3 +1,15 @@
+# Release 1.139 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/97?closed=1)
+### Features:
+- Home Screen Quick Actions [#780](https://github.com/StepicOrg/stepik-ios/pull/780)
+- Visited courses course list [#782](https://github.com/StepicOrg/stepik-ios/pull/782)
+- Pull-to-refresh support for non-organization profiles [#783](https://github.com/StepicOrg/stepik-ios/pull/783)
+
+### Enhancements:
+- Сentralize URLs building [#779](https://github.com/StepicOrg/stepik-ios/pull/779)
+
+### Bug Fixes:
+- Disable mark all as read button when data is empty [#781](https://github.com/StepicOrg/stepik-ios/pull/781)
+
 # Release 1.138 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/96?closed=1)
 ### Features:
 - New fill blanks [#775](https://github.com/StepicOrg/stepik-ios/pull/775)
