@@ -1,3 +1,15 @@
+# Release 1.140 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/98?closed=1)
+### Features:
+- Horizontal course list pagination [#788](https://github.com/StepicOrg/stepik-ios/pull/788)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Fix current user profile isGuest attribute [#785](https://github.com/StepicOrg/stepik-ios/pull/785)
+- Manually stop video playback on autoplay & dismiss [#786](https://github.com/StepicOrg/stepik-ios/pull/786)
+- Retry poll submission [#787](https://github.com/StepicOrg/stepik-ios/pull/787)
+
 # Release 1.139 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/97?closed=1)
 ### Features:
 - Home Screen Quick Actions [#780](https://github.com/StepicOrg/stepik-ios/pull/780)
