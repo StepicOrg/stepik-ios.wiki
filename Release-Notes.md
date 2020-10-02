@@ -1,3 +1,32 @@
+# Release 1.143 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/101?closed=1)
+### Features:
+- LaTeX view [#795](https://github.com/StepicOrg/stepik-ios/pull/795)
+
+### Enhancements:
+- Update retention notifications text [#797](https://github.com/StepicOrg/stepik-ios/pull/797)
+- iOS 14 support for ActionSheetDatePicker [#798](https://github.com/StepicOrg/stepik-ios/pull/798)
+
+### Bug Fixes:
+- Fix crash when video URLs is empty [#799](https://github.com/StepicOrg/stepik-ios/pull/799)
+
+# Release 1.141 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/99?closed=1)
+### Features:
+- iOS 14 support [#792](https://github.com/StepicOrg/stepik-ios/pull/792)
+
+### Enhancements:
+- Bumps:
+	- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.8 to 5.6.9
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.30.0 to 6.32.0
+	- [Nuke](https://github.com/kean/Nuke) from 9.1.1 to 9.1.2
+	- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.8.4 to 5.9.0
+	- [SwiftLint](https://github.com/realm/SwiftLint) from 0.40.0 to 0.40.2
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.156.1 to 2.159.0
+	- [Nimble](https://github.com/Quick/Nimble) from 8.1.1 to 8.1.2
+	- [DeviceKit](https://github.com/devicekit/DeviceKit) from 3.2.0 to 4.0.0
+
+### Bug Fixes:
+- Fix visited course list appearance [#790](https://github.com/StepicOrg/stepik-ios/pull/790)
+
 # Release 1.140 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/98?closed=1)
 ### Features:
 - Horizontal course list pagination [#788](https://github.com/StepicOrg/stepik-ios/pull/788)
