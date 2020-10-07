@@ -1,3 +1,25 @@
+# Release 1.144 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/102?closed=1)
+### Features:
+- Discussions improvements [#804](https://github.com/StepicOrg/stepik-ios/pull/804)
+
+### Enhancements:
+- Fix unreachable support URL in app metadata [#801](https://github.com/StepicOrg/stepik-ios/pull/801)
+- Update dependencies [#802](https://github.com/StepicOrg/stepik-ios/pull/802)
+	- Bumps:
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.159.0 to 2.162.0
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from from 5.9.0 to 5.9.2
+		- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.9 to 5.6.10
+		- [facebook-ios-sdk](https://github.com/facebook/facebook-ios-sdk) from 7.1.0 to 8.0.0
+		- [SwiftLint](https://github.com/realm/SwiftLint) from 0.40.2 to 0.40.3
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.32.0 to 6.33.0
+		- [DeviceKit](https://github.com/devicekit/DeviceKit) from 4.0.0 to 4.1.0
+		- [Charts](https://github.com/danielgindi/Charts) from 3.4.0 to 3.6.0
+		- [Nimble](https://github.com/Quick/Nimble) from 9.0.0-rc.2 to 9.0.0-rc.3
+		- [SwiftDate](https://github.com/malcommac/SwiftDate) from 6.1.0 to 6.2.0
+
+### Bug Fixes:
+- Fetch current user profile updates [#803](https://github.com/StepicOrg/stepik-ios/pull/803)
+
 # Release 1.143 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/101?closed=1)
 ### Features:
 - LaTeX view [#795](https://github.com/StepicOrg/stepik-ios/pull/795)
