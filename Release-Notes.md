@@ -1,3 +1,21 @@
+# Release 1.145 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/103?closed=1)
+### Features:
+- Visited courses list sync with API [#806](https://github.com/StepicOrg/stepik-ios/pull/806)
+- Update stories appearance [#807](https://github.com/StepicOrg/stepik-ios/pull/807)
+
+### Enhancements:
+- Lesson container load data improvements [#809](https://github.com/StepicOrg/stepik-ios/pull/809)
+- Update dependencies [#808](https://github.com/StepicOrg/stepik-ios/pull/808)
+	- Bumps:
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.162.0 to 2.163.0
+		- [ActionSheetPicker-3.0](https://github.com/skywinder/ActionSheetPicker-3.0) from 2.6.0 to 2.6.1
+		- [Nimble](https://github.com/Quick/Nimble) from 9.0.0-rc.3 to 9.0.0
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.33.0 to 6.34.0
+		- [Kanna](https://github.com/tid-kijyun/Kanna) from 5.2.2 to 5.2.3
+
+### Bug Fixes:
+- None
+
 # Release 1.144 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/102?closed=1)
 ### Features:
 - Discussions improvements [#804](https://github.com/StepicOrg/stepik-ios/pull/804)
