@@ -1,3 +1,13 @@
+# Release 1.146 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/104?closed=1)
+### Features:
+- Table quiz [#812](https://github.com/StepicOrg/stepik-ios/pull/812)
+
+### Enhancements:
+- Step container load data improvements [#811](https://github.com/StepicOrg/stepik-ios/pull/811)
+
+### Bug Fixes:
+- None
+
 # Release 1.145 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/103?closed=1)
 ### Features:
 - Visited courses list sync with API [#806](https://github.com/StepicOrg/stepik-ios/pull/806)
