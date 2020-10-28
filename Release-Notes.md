@@ -1,3 +1,13 @@
+# Release 1.147 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/105?closed=1)
+### Features:
+- Quiz container load data improvements [#814](https://github.com/StepicOrg/stepik-ios/pull/814)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.146 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/104?closed=1)
 ### Features:
 - Table quiz [#812](https://github.com/StepicOrg/stepik-ios/pull/812)
