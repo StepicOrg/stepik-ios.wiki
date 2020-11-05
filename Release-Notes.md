@@ -1,3 +1,15 @@
+# Release 1.148 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/106?closed=1)
+### Features:
+- Course list filters [#815](https://github.com/StepicOrg/stepik-ios/pull/815)
+- Platform filter for StoryTemplatesAPI [#817](https://github.com/StepicOrg/stepik-ios/pull/817)
+- Course info tabs display loading state [#818](https://github.com/StepicOrg/stepik-ios/pull/818)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.147 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/105?closed=1)
 ### Features:
 - Quiz container load data improvements [#814](https://github.com/StepicOrg/stepik-ios/pull/814)
