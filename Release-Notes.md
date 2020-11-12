@@ -1,3 +1,23 @@
+# Release 1.149 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/107?closed=1)
+### Features:
+- New catalog API [#822](https://github.com/StepicOrg/stepik-ios/pull/822)
+
+### Enhancements:
+- Update dependencies [#821](https://github.com/StepicOrg/stepik-ios/pull/821)
+	- Bumps:
+		- [Alamofire](https://github.com/Alamofire/Alamofire) from 5.2.2 to 5.4.0
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.163.0 to 2.166.0
+		- [Facebook SDK](https://github.com/facebook/facebook-ios-sdk) from 8.0.0 to 8.1.0
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 6.34.0 to 7.0.0
+		- [Atributika](https://github.com/psharanda/Atributika) from 4.9.9 to 4.9.10
+		- [ActionSheetPicker-3.0](https://github.com/skywinder/ActionSheetPicker-3.0) from 2.6.1 to 2.7.1
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from from 5.9.2 to 5.9.4
+		- [DeviceKit](https://github.com/devicekit/DeviceKit) from 4.1.0 to 4.2.1
+		- [CocoaPods](https://github.com/CocoaPods/CocoaPods) from 1.9.3 to 1.10.0
+
+### Bug Fixes:
+- Start story progress animation from the current position if needed [#820](https://github.com/StepicOrg/stepik-ios/pull/820)
+
 # Release 1.148 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/106?closed=1)
 ### Features:
 - Course list filters [#815](https://github.com/StepicOrg/stepik-ios/pull/815)
