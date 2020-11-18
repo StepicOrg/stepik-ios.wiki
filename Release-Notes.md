@@ -1,3 +1,14 @@
+# Release 1.150 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/108?closed=1)
+### Features:
+- New catalog container view [#824](https://github.com/StepicOrg/stepik-ios/pull/824)
+- Embedded mode support for WebView [#825](https://github.com/StepicOrg/stepik-ios/pull/825)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.149 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/107?closed=1)
 ### Features:
 - New catalog API [#822](https://github.com/StepicOrg/stepik-ios/pull/822)
