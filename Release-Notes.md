@@ -1,3 +1,26 @@
+# Release 1.151 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/109?closed=1)
+### Features:
+- Catalog deep link [#830](https://github.com/StepicOrg/stepik-ios/pull/830)
+- New catalog full course lists [#831](https://github.com/StepicOrg/stepik-ios/pull/831)
+- New catalog simple course lists [#832](https://github.com/StepicOrg/stepik-ios/pull/832)
+
+### Enhancements:
+- Update dependencies [#827](https://github.com/StepicOrg/stepik-ios/pull/827)
+	- Bumps:
+		- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.11.1 to 3.12.0
+		- [SwiftLint](https://github.com/realm/SwiftLint) from 0.40.3 to 0.41.0
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.0.0 to 7.1.0
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from from 5.9.4 to 5.9.5
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.166.0 to 2.167.0
+		- [Facebook SDK](https://github.com/facebook/facebook-ios-sdk) from 8.1.0 to 8.2.0
+		- [SwiftDate](https://github.com/malcommac/SwiftDate) from 6.2.0 to 6.3.0
+		- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.10 to 5.6.11
+		- [Nuke](https://github.com/kean/Nuke) from 9.1.2 to 9.1.3
+
+### Bug Fixes:
+- Fix table quiz pan modal presentation on iPad [#828](https://github.com/StepicOrg/stepik-ios/pull/828)
+- Add close button in table quiz pad modal [#829](https://github.com/StepicOrg/stepik-ios/pull/829)
+
 # Release 1.150 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/108?closed=1)
 ### Features:
 - New catalog container view [#824](https://github.com/StepicOrg/stepik-ios/pull/824)
