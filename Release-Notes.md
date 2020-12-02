@@ -1,3 +1,19 @@
+# Release 1.152 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/110?closed=1)
+### Features:
+- Update adaptive rating URL [#837](https://github.com/StepicOrg/stepik-ios/pull/837)
+- New catalog authors [#838](https://github.com/StepicOrg/stepik-ios/pull/838)
+
+### Enhancements:
+- Update dependencies [#835](https://github.com/StepicOrg/stepik-ios/pull/835)
+	- Bumps:
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.167.0 to 2.168.0
+		- [SwiftDate](https://github.com/malcommac/SwiftDate) from 6.3.0 to 6.3.1
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from from 5.9.5 to 5.10.0
+
+### Bug Fixes:
+- Fix HTML tags are visible in course widget summary label [#834](https://github.com/StepicOrg/stepik-ios/pull/834)
+- Fix profile update remote action [#836](https://github.com/StepicOrg/stepik-ios/pull/836)
+
 # Release 1.151 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/109?closed=1)
 ### Features:
 - Catalog deep link [#830](https://github.com/StepicOrg/stepik-ios/pull/830)
