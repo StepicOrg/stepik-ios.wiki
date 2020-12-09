@@ -1,3 +1,19 @@
+# Release 1.153 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/111?closed=1)
+### Features:
+- Course info tab reviews error placeholder [#841](https://github.com/StepicOrg/stepik-ios/pull/841)
+- New catalog course list pagination [#846](https://github.com/StepicOrg/stepik-ios/pull/846)
+
+### Enhancements:
+- Update dependencies [#840](https://github.com/StepicOrg/stepik-ios/pull/840)
+	- Bumps:
+		- [Nuke](https://github.com/kean/Nuke) from 9.1.3 to 9.2.0
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.168.0 to 2.169.0
+
+### Bug Fixes:
+- IAP refresh receipt [#843](https://github.com/StepicOrg/stepik-ios/pull/843)
+- Fix choice quiz empty reply [#844](https://github.com/StepicOrg/stepik-ios/pull/844)
+- Fix MathJax undefined control sequence \N \Z \R [#845](https://github.com/StepicOrg/stepik-ios/pull/845)
+
 # Release 1.152 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/110?closed=1)
 ### Features:
 - Update adaptive rating URL [#837](https://github.com/StepicOrg/stepik-ios/pull/837)
