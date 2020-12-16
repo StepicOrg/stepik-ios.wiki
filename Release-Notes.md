@@ -1,3 +1,18 @@
+# Release 1.154 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/112?closed=1)
+### Features:
+- Course query params [#848](https://github.com/StepicOrg/stepik-ios/pull/848)
+- New catalog simple course lists grid [#852](https://github.com/StepicOrg/stepik-ios/pull/852)
+- New catalog similar course lists [#853](https://github.com/StepicOrg/stepik-ios/pull/853)
+
+### Enhancements:
+- Update dependencies [#849](https://github.com/StepicOrg/stepik-ios/pull/849)
+	- Bumps:
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.1.0 to 7.3.0
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.169.0 to 2.170.0
+
+### Bug Fixes:
+- Refresh home enrolled course list on the empty state [#850](https://github.com/StepicOrg/stepik-ios/pull/850)
+
 # Release 1.153 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/111?closed=1)
 ### Features:
 - Course info tab reviews error placeholder [#841](https://github.com/StepicOrg/stepik-ios/pull/841)
