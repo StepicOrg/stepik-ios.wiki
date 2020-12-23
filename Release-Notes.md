@@ -1,3 +1,19 @@
+# Release 1.155 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/113?closed=1)
+### Features:
+- New catalog [#842](https://github.com/StepicOrg/stepik-ios/pull/842)
+- Update search course params [#856](https://github.com/StepicOrg/stepik-ios/pull/856)
+- Stories reactions [#858](https://github.com/StepicOrg/stepik-ios/pull/858)
+- Steps is_enabled [#859](https://github.com/StepicOrg/stepik-ios/pull/859)
+
+### Enhancements:
+- Update dependencies [#855](https://github.com/StepicOrg/stepik-ios/pull/855)
+	- Bumps:
+		- [SwiftLint](https://github.com/realm/SwiftLint) from 0.41.0 to 0.42.0
+		- [Agrume](https://github.com/JanGorman/Agrume) from 5.6.11 to 5.6.12
+
+### Bug Fixes:
+- None
+
 # Release 1.154 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/112?closed=1)
 ### Features:
 - Course query params [#848](https://github.com/StepicOrg/stepik-ios/pull/848)
@@ -222,7 +238,7 @@
 - Сentralize URLs building [#779](https://github.com/StepicOrg/stepik-ios/pull/779)
 
 ### Bug Fixes:
-- Disable mark all as read button when data is empty [#781](https://github.com/StepicOrg/stepik-ios/pull/781)
+- Disable mark all as a reading button when data is empty [#781](https://github.com/StepicOrg/stepik-ios/pull/781)
 
 # Release 1.138 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/96?closed=1)
 ### Features:
@@ -250,7 +266,7 @@
 - Fix an incorrect number of points for steps with discounting policy [#768](https://github.com/StepicOrg/stepik-ios/pull/768)
 - Fix discussions name label constraints [#769](https://github.com/StepicOrg/stepik-ios/pull/769)
 - Fix links clicks in discussions [#770](https://github.com/StepicOrg/stepik-ios/pull/770)
-- Fallback to syllabus on continue learning error [#773](https://github.com/StepicOrg/stepik-ios/pull/773)
+- Fallback to the syllabus on continuing learning error [#773](https://github.com/StepicOrg/stepik-ios/pull/773)
 
 # Release 1.136 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/94?closed=1)
 ### Features:
@@ -272,7 +288,7 @@
 
 ### Bug Fixes:
 - Show submissions alert action only for quizzes [#754](https://github.com/StepicOrg/stepik-ios/pull/754)
-- Core Data crash with establish relationship between submission and attempt [#756](https://github.com/StepicOrg/stepik-ios/pull/756)
+- Core Data crash with establishing the relationship between submission and attempt [#756](https://github.com/StepicOrg/stepik-ios/pull/756)
 - Crash in `DevicesAPI.delete(,headers:, success:, error:)` [#757](https://github.com/StepicOrg/stepik-ios/pull/757)
 - Core Data crashes on perform fetch requests [#758](https://github.com/StepicOrg/stepik-ios/pull/758)
 - New profile fixes [#760](https://github.com/StepicOrg/stepik-ios/pull/760)
@@ -1136,7 +1152,7 @@
 
 # Release 1.49 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/11?closed=1)
 ## Main & Common
-* Fixed deeplinks for uncached courses [#173](https://github.com/StepicOrg/stepik-ios/pull/173)
+* Fixed deep links for uncached courses [#173](https://github.com/StepicOrg/stepik-ios/pull/173)
 * Animated onboarding [#201](https://github.com/StepicOrg/stepik-ios/pull/201)
 * Remote config [#200](https://github.com/StepicOrg/stepik-ios/pull/200)
 * Smart refresh for CourseList and fetching in background thread [#199](https://github.com/StepicOrg/stepik-ios/pull/199)
@@ -1169,7 +1185,7 @@
 * New home [#152](https://github.com/StepicOrg/stepik-ios/pull/152)
 * New Tab Bar [#155](https://github.com/StepicOrg/stepik-ios/pull/155) [#146](https://github.com/StepicOrg/stepik-ios/pull/146)
 * PagerController crash fixes [#151](https://github.com/StepicOrg/stepik-ios/pull/151)
-* Fixed performRequest token refresh race [#157](https://github.com/StepicOrg/stepik-ios/pull/157)
+* Fixed perform request token refresh race [#157](https://github.com/StepicOrg/stepik-ios/pull/157)
 * Removed video quality label in video steps [#150](https://github.com/StepicOrg/stepik-ios/pull/150)
 * Support font style tags in profile [#148](https://github.com/StepicOrg/stepik-ios/pull/148)
 * 'Next lesson' between sections [#147](https://github.com/StepicOrg/stepik-ios/pull/147)
@@ -1237,11 +1253,11 @@
 * Course search queries [#75](https://github.com/StepicOrg/stepik-ios/pull/75)
 * Fixed bad token refreshes [#77](https://github.com/StepicOrg/stepik-ios/pull/77)
 * Fixed audio block in step text [#78](https://github.com/StepicOrg/stepik-ios/pull/78)
-* Prefilling email field on bad signup with social network [#72](https://github.com/StepicOrg/stepik-ios/pull/72)
+* Prefilling email field on bad signup with the social network [#72](https://github.com/StepicOrg/stepik-ios/pull/72)
 * Fixed main screen crash by moving didSetCourses() to main thread [#73](https://github.com/StepicOrg/stepik-ios/pull/73)
 * Added time to deadlines in sections [#74](https://github.com/StepicOrg/stepik-ios/pull/74)
 ## Adaptive
-- Stats (progress by weeks, chart with last 7 days XP, etc) [#71](https://github.com/StepicOrg/stepik-ios/pull/71)
+- Stats (progress by weeks, a chart with last 7 days XP, etc) [#71](https://github.com/StepicOrg/stepik-ios/pull/71)
 - Achievements [#71](https://github.com/StepicOrg/stepik-ios/pull/71)
 - Local push notifications [#76](https://github.com/StepicOrg/stepik-ios/pull/76)
 - Fix crash when course passed [#81](https://github.com/StepicOrg/stepik-ios/pull/81)
@@ -1301,7 +1317,7 @@
 * Transfer app to Stepik corporate account
 * Fixed certificates -> profile tab bar displaying
 * Fixed previous lesson behavior, when there is a bad connection
-* Anonymous users now proceed to "Find Courses" tab after opening the app
+* Anonymous users now proceed to the "Find Courses" tab after opening the app
 
 
 # Release 1.33 (beta 3.05.2017)
