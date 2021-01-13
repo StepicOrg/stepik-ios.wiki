@@ -1,3 +1,21 @@
+# Release 1.156 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/114?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Fix quiz title visibility [#861](https://github.com/StepicOrg/stepik-ios/pull/861)
+- Handle ENOSPC error on downloading [#862](https://github.com/StepicOrg/stepik-ios/pull/862)
+- Position table quiz modal content relative to the Safe Area [#863](https://github.com/StepicOrg/stepik-ios/pull/863)
+- Collect all stories pages [#864](https://github.com/StepicOrg/stepik-ios/pull/864)
+- Fix table quiz pan modal content size not fitting [#865](https://github.com/StepicOrg/stepik-ios/pull/865)
+- Fix infinite progress hud on creating personal deadlines [#866](https://github.com/StepicOrg/stepik-ios/pull/866)
+- Fix remove local notifications personal deadlines on delete schedule [#867](https://github.com/StepicOrg/stepik-ios/pull/867)
+- Fix local notifications routing [#868](https://github.com/StepicOrg/stepik-ios/pull/868)
+- Fix profile contentInsets [#869](https://github.com/StepicOrg/stepik-ios/pull/869)
+
 # Release 1.155 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/113?closed=1)
 ### Features:
 - New catalog [#842](https://github.com/StepicOrg/stepik-ios/pull/842)
