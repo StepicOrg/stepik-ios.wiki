@@ -1,3 +1,23 @@
+# Release 1.157 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/115?closed=1)
+### Features:
+- RemoteConfig value for search-results query parameters [#871](https://github.com/StepicOrg/stepik-ios/pull/871)
+- Move stories from catalog to home [#872](https://github.com/StepicOrg/stepik-ios/pull/872)
+- Widget Extension [#874](https://github.com/StepicOrg/stepik-ios/pull/874)
+
+### Enhancements:
+- Update dependencies [#873](https://github.com/StepicOrg/stepik-ios/pull/873)
+	- Bumps:
+		- [Alamofire](https://github.com/Alamofire/Alamofire) from 5.4.0 to 5.4.1
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.10.0 to 5.10.2
+		- [Nuke](https://github.com/kean/Nuke) from 9.2.0 to 9.2.3
+		- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.12.0 to 3.14.0
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.170.0 to 2.171.0
+		- [CocoaPods](https://github.com/CocoaPods/CocoaPods) from 1.10.0 to 1.10.1
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.3.0 to 7.4.0
+
+### Bug Fixes:
+- None
+
 # Release 1.156 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/114?closed=1)
 ### Features:
 - None
