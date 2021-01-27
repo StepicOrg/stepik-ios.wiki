@@ -1,3 +1,18 @@
+# Release 1.158 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/116?closed=1)
+### Features:
+- Update free answer quiz title [#877](https://github.com/StepicOrg/stepik-ios/pull/877)
+- Deep link to story [#878](https://github.com/StepicOrg/stepik-ios/pull/878)
+- Add promo stories support [#879](https://github.com/StepicOrg/stepik-ios/pull/879)
+
+### Enhancements:
+- Update dependencies [#876](https://github.com/StepicOrg/stepik-ios/pull/876)
+	- Bumps:
+		- [Nuke](https://github.com/kean/Nuke) from 9.2.3 to 9.2.4
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.171.0 to 2.172.0
+
+### Bug Fixes:
+- Fix playing media while in the background on iOS 14 [#880](https://github.com/StepicOrg/stepik-ios/pull/880)
+
 # Release 1.157 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/115?closed=1)
 ### Features:
 - RemoteConfig value for search-results query parameters [#871](https://github.com/StepicOrg/stepik-ios/pull/871)
