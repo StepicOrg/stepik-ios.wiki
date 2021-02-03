@@ -1,3 +1,20 @@
+# Release 1.159 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/117?closed=1)
+### Features:
+- Picture in Picture [#883](https://github.com/StepicOrg/stepik-ios/pull/883)
+- Next step button for theory steps [#884](https://github.com/StepicOrg/stepik-ios/pull/884)
+- Course price promo [#886](https://github.com/StepicOrg/stepik-ios/pull/886)
+
+### Enhancements:
+- Update dependencies [#882](https://github.com/StepicOrg/stepik-ios/pull/882)
+	- Bumps:
+		- [Tabman](https://github.com/uias/Tabman) from 2.8.0 to 2.10.0
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.10.2 to 5.10.3
+		- [YandexMobileMetrica](https://github.com/yandexmobile/metrica-sdk-ios) from 3.14.0 to 3.14.1
+
+### Bug Fixes:
+- Fix syllabus always displays units placeholders on continue learning [#885](https://github.com/StepicOrg/stepik-ios/pull/885)
+- Fix HTML content detection [#887](https://github.com/StepicOrg/stepik-ios/pull/887)
+
 # Release 1.158 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/116?closed=1)
 ### Features:
 - Update free answer quiz title [#877](https://github.com/StepicOrg/stepik-ios/pull/877)
