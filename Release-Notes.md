@@ -1,3 +1,6 @@
+# Hotfix 1.159
+- Fix crash on next/previous unit navigation for iOS 13 devices [#APPS-3208](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-3208).
+
 # Release 1.159 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/117?closed=1)
 ### Features:
 - Picture in Picture [#883](https://github.com/StepicOrg/stepik-ios/pull/883)
