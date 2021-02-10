@@ -1,3 +1,29 @@
+# Release 1.160 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/118?closed=1)
+### Features:
+- Not display success user code run status [#890](https://github.com/StepicOrg/stepik-ios/pull/890)
+- Layout for see all cell in course list [#893](https://github.com/StepicOrg/stepik-ios/pull/893)
+- New home continue learning widget [#895](https://github.com/StepicOrg/stepik-ios/pull/895)
+
+### Enhancements:
+- Update dependencies [#889](https://github.com/StepicOrg/stepik-ios/pull/889)
+	- Bumps:
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.4.0 to 7.5.0
+		- [SDWebImage](https://github.com/SDWebImage/SDWebImage) from 5.10.3 to 5.10.4
+		- [vk-ios-sdk](https://github.com/VKCOM/vk-ios-sdk) from 1.5.1 to 1.6.2
+		- [lottie-ios](https://github.com/airbnb/lottie-ios) from 2.5.3 to 3.2.0
+		- [Amplitude](https://github.com/amplitude/Amplitude-iOS) from 4.9.3 to 7.2.2
+		- [IQKeyboardManager](https://github.com/hackiftekhar/IQKeyboardManager) from 6.5.4 to 6.5.6
+		- [Kanna](https://github.com/tid-kijyun/Kanna) from 5.2.2 to 5.2.4
+		- [Koloda](https://github.com/Yalantis/Koloda) from 5.0 to 5.0.1
+		- [EasyTipView](https://github.com/teodorpatras/EasyTipView) from 2.0.4 to 2.1.0
+		- [Branch](https://github.com/BranchMetrics/ios-branch-deep-linking-attribution) from 0.31.0 to 0.37.0
+	- Removes:
+		- Reveal-SDK
+
+### Bug Fixes:
+- Fix LatexView clickable images script [#891](https://github.com/StepicOrg/stepik-ios/pull/891)
+- Fix course title not fit in the card on small screen [#892](https://github.com/StepicOrg/stepik-ios/pull/892)
+
 # Hotfix 1.159
 - Fix crash on next/previous unit navigation for iOS 13 devices [#APPS-3208](https://vyahhi.myjetbrains.com/youtrack/issue/APPS-3208).
 
