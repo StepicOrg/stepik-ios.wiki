@@ -1,3 +1,15 @@
+# Release 1.161 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/119?closed=1)
+### Features:
+- Use monospace font for feedbacks [#898](https://github.com/StepicOrg/stepik-ios/pull/898)
+- Update steps CSS [#899](https://github.com/StepicOrg/stepik-ios/pull/899)
+- Course purchase remind notifications [#901](https://github.com/StepicOrg/stepik-ios/pull/901)
+
+### Enhancements:
+- Optimize syllabus download state [#900](https://github.com/StepicOrg/stepik-ios/pull/900)
+
+### Bug Fixes:
+- Hide empty feedbacks [#897](https://github.com/StepicOrg/stepik-ios/pull/897)
+
 # Release 1.160 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/118?closed=1)
 ### Features:
 - Not display success user code run status [#890](https://github.com/StepicOrg/stepik-ios/pull/890)
