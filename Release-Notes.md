@@ -1,3 +1,21 @@
+# Release 1.162 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/120?closed=1)
+### Features:
+- Update submission cell appearance [#904](https://github.com/StepicOrg/stepik-ios/pull/904)
+- Submissions for teacher [#905](https://github.com/StepicOrg/stepik-ios/pull/905)
+
+### Enhancements:
+- Update dependencies [#903](https://github.com/StepicOrg/stepik-ios/pull/903)
+	- Bumps:
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.172.0 to 2.175.0
+		- [Quick](https://github.com/Quick/Quick) from 3.0.0 to 3.1.2
+		- [lottie-ios](https://github.com/airbnb/lottie-ios) from 3.2.0 to 3.2.1
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.5.0 to 7.6.0
+		- [Branch](https://github.com/BranchMetrics/ios-branch-deep-linking-attribution) from 0.37.0 to 1.38.0
+		- [DeviceKit](https://github.com/devicekit/DeviceKit) from 4.2.1 to 4.3.0
+
+### Bug Fixes:
+- None
+
 # Release 1.161 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/119?closed=1)
 ### Features:
 - Use monospace font for feedbacks [#898](https://github.com/StepicOrg/stepik-ios/pull/898)
