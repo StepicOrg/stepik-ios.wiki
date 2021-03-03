@@ -1,3 +1,16 @@
+# Release 1.163 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/121?closed=1)
+### Features:
+- Present student submissions from comments for teacher [#907](https://github.com/StepicOrg/stepik-ios/pull/907)
+- Update discussions appearance [#910](https://github.com/StepicOrg/stepik-ios/pull/910)
+- Add skeletons for course info [#911](https://github.com/StepicOrg/stepik-ios/pull/911)
+- New enrolled courses [#912](https://github.com/StepicOrg/stepik-ios/pull/912)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Fix lesson deep-link navigation in lesson module [#908](https://github.com/StepicOrg/stepik-ios/pull/908)
+
 # Release 1.162 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/120?closed=1)
 ### Features:
 - Update submission cell appearance [#904](https://github.com/StepicOrg/stepik-ios/pull/904)
