@@ -1,3 +1,19 @@
+# Release 1.164 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/122?closed=1)
+### Features:
+- Update disabled steps appearance [#914](https://github.com/StepicOrg/stepik-ios/pull/914)
+
+### Enhancements:
+- Update dependencies [#915](https://github.com/StepicOrg/stepik-ios/pull/915)
+	- Bumps:
+		- [fastlane](https://github.com/fastlane/fastlane) from 2.176.0 to 2.177.0
+		- [SwiftLint](https://github.com/realm/SwiftLint) from 0.42.0 to 0.43.0
+		- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.6.0 to 7.7.0
+		- [Nuke](https://github.com/kean/Nuke) from 9.2.4 to 9.3.0
+		- [Amplitude](https://github.com/amplitude/Amplitude-iOS) from 7.2.2 to 7.3.0
+
+### Bug Fixes:
+- None
+
 # Release 1.163 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/121?closed=1)
 ### Features:
 - Present student submissions from comments for teacher [#907](https://github.com/StepicOrg/stepik-ios/pull/907)
