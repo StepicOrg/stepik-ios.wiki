@@ -1,3 +1,21 @@
+# Release 1.165 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/123?closed=1)
+### Features:
+- Submissions review [#917](https://github.com/StepicOrg/stepik-ios/pull/917)
+- Syllabus error state placeholder [#924](https://github.com/StepicOrg/stepik-ios/pull/924)
+- Story part feedback [#925](https://github.com/StepicOrg/stepik-ios/pull/925)
+
+### Enhancements:
+- Bumps:
+	- [Branch](https://github.com/BranchMetrics/ios-branch-deep-linking-attribution) from 1.38.0 to 1.39.1
+	- [Amplitude](https://github.com/amplitude/Amplitude-iOS) from 7.3.0 to 8.0.0
+	- [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.7.0 to 7.8.0
+	- [fastlane](https://github.com/fastlane/fastlane) from 2.177.0 to 2.178.0.
+- UI Testing Bundle [#921](https://github.com/StepicOrg/stepik-ios/pull/921)
+
+### Bug Fixes:
+- Fix autoplay on next step navigation [#922](https://github.com/StepicOrg/stepik-ios/pull/922)
+- Fix video player automatically playing after screen unlock [#923](https://github.com/StepicOrg/stepik-ios/pull/923)
+
 # Release 1.164 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/122?closed=1)
 ### Features:
 - Update disabled steps appearance [#914](https://github.com/StepicOrg/stepik-ios/pull/914)
