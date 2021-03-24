@@ -1,3 +1,21 @@
+# Release 1.166 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/124?closed=1)
+### Features:
+- Disabled step for teacher [#932](https://github.com/StepicOrg/stepik-ios/pull/932)
+- Recommended courses catalog block [#933](https://github.com/StepicOrg/stepik-ios/pull/933)
+
+### Enhancements:
+- Configure linter for UI Testing target [#929](https://github.com/StepicOrg/stepik-ios/pull/929)
+- Adopt NSSecureCoding [#934](https://github.com/StepicOrg/stepik-ios/pull/934)
+- Bumps:
+    - [Firebase](https://github.com/firebase/firebase-ios-sdk) from 7.8.0 to 7.8.1
+    - [SwiftLint](https://github.com/realm/SwiftLint) from 0.43.0 to 0.43.1
+    - [Amplitude](https://github.com/amplitude/Amplitude-iOS) from 8.0.0 to 8.1.0
+
+### Bug Fixes:
+- Fix discussions popover crash [#927](https://github.com/StepicOrg/stepik-ios/pull/927)
+- Fix continue learning when joined course for the first time [#930](https://github.com/StepicOrg/stepik-ios/pull/930)
+- Fix Log Out button is visible in settings when the current user is unauthorized [#931](https://github.com/StepicOrg/stepik-ios/pull/931)
+
 # Release 1.165 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/123?closed=1)
 ### Features:
 - Submissions review [#917](https://github.com/StepicOrg/stepik-ios/pull/917)
