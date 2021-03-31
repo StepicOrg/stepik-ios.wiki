@@ -1,3 +1,15 @@
+# Release 1.167 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/125?closed=1)
+### Features:
+- Syllabus exams redesign [#941](https://github.com/StepicOrg/stepik-ios/pull/941)
+
+### Enhancements:
+- Clean up legacy code [#938](https://github.com/StepicOrg/stepik-ios/pull/938)
+- Bump fastlane from 2.178.0 to 2.179.0 [#940](https://github.com/StepicOrg/stepik-ios/pull/940)
+
+### Bug Fixes:
+- Fix syllabus unit likes count text [#937](https://github.com/StepicOrg/stepik-ios/pull/937)
+- Fix VK authorization through Web [#939](https://github.com/StepicOrg/stepik-ios/pull/939)
+
 # Release 1.166 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/124?closed=1)
 ### Features:
 - Disabled step for teacher [#932](https://github.com/StepicOrg/stepik-ios/pull/932)
