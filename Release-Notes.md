@@ -1,3 +1,14 @@
+# Release 1.168 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/126?closed=1)
+### Features:
+- Stepik Academy catalog block [#944](https://github.com/StepicOrg/stepik-ios/pull/944)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Fix layout not fitting on small screen sizes [#943](https://github.com/StepicOrg/stepik-ios/pull/943)
+- Fix syllabus exam state when closed by dates [#945](https://github.com/StepicOrg/stepik-ios/pull/945)
+
 # Release 1.167 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/125?closed=1)
 ### Features:
 - Syllabus exams redesign [#941](https://github.com/StepicOrg/stepik-ios/pull/941)
