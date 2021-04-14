@@ -1,3 +1,14 @@
+# Release 1.169 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/127?closed=1)
+### Features:
+- Debug menu [#951](https://github.com/StepicOrg/stepik-ios/pull/951)
+
+### Enhancements:
+- Refactor notifications [#952](https://github.com/StepicOrg/stepik-ios/pull/952)
+- Update dependencies [#948](https://github.com/StepicOrg/stepik-ios/pull/948)
+
+### Bug Fixes:
+- Fix table quiz pan modal safe area updates [#949](https://github.com/StepicOrg/stepik-ios/pull/949)
+
 # Release 1.168 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/126?closed=1)
 ### Features:
 - Stepik Academy catalog block [#944](https://github.com/StepicOrg/stepik-ios/pull/944)
