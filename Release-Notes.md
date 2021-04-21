@@ -1,3 +1,15 @@
+# Release 1.170 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/123?closed=1)
+### Features:
+- Lesson unreachable unit navigation messages [#955](https://github.com/StepicOrg/stepik-ios/pull/955)
+
+### Enhancements:
+- Add registration UI tests [#935](https://github.com/StepicOrg/stepik-ios/pull/935)
+- Add FLEX for in-app debugging and exploration [#954](https://github.com/StepicOrg/stepik-ios/pull/954)
+- Bump fastlane from 2.180.1 to 2.181.0 [#956](https://github.com/StepicOrg/stepik-ios/pull/956)
+
+### Bug Fixes:
+- None
+
 # Release 1.169 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/127?closed=1)
 ### Features:
 - Debug menu [#951](https://github.com/StepicOrg/stepik-ios/pull/951)
