@@ -1,3 +1,15 @@
+# Release 1.171 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/124?closed=1)
+### Features:
+- Send analytics event on content language change [#958](https://github.com/StepicOrg/stepik-ios/pull/958)
+- Send analytics event on buy course click to metrics API [#959](https://github.com/StepicOrg/stepik-ios/pull/959)
+- Finished demo module modal [#961](https://github.com/StepicOrg/stepik-ios/pull/961)
+
+### Enhancements:
+- Update dependencies [#960](https://github.com/StepicOrg/stepik-ios/pull/960)
+
+### Bug Fixes:
+- None
+
 # Release 1.170 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/123?closed=1)
 ### Features:
 - Lesson unreachable unit navigation messages [#955](https://github.com/StepicOrg/stepik-ios/pull/955)
