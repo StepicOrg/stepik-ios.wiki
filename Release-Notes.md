@@ -1,4 +1,15 @@
-# Release 1.171 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/124?closed=1)
+# Release 1.172 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/130?closed=1)
+### Features:
+- Debug menu test deep links [#965](https://github.com/StepicOrg/stepik-ios/pull/965)
+- Previous unit navigation unreachable messages [#966](https://github.com/StepicOrg/stepik-ios/pull/966)
+
+### Enhancements:
+- Update testing pods [#964](https://github.com/StepicOrg/stepik-ios/pull/964)
+
+### Bug Fixes:
+- None
+
+# Release 1.171 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/129?closed=1)
 ### Features:
 - Send analytics event on content language change [#958](https://github.com/StepicOrg/stepik-ios/pull/958)
 - Send analytics event on buy course click to metrics API [#959](https://github.com/StepicOrg/stepik-ios/pull/959)
@@ -10,7 +21,7 @@
 ### Bug Fixes:
 - None
 
-# Release 1.170 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/123?closed=1)
+# Release 1.170 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/128?closed=1)
 ### Features:
 - Lesson unreachable unit navigation messages [#955](https://github.com/StepicOrg/stepik-ios/pull/955)
 
