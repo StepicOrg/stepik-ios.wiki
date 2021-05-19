@@ -1,3 +1,16 @@
+# Release 1.173 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/131?closed=1)
+### Features:
+- Finished steps modal [#968](https://github.com/StepicOrg/stepik-ios/pull/968)
+- Course default promo code [#970](https://github.com/StepicOrg/stepik-ios/pull/970)
+- Quiz submit button with outline style when can retry last step [#974](https://github.com/StepicOrg/stepik-ios/pull/974)
+
+### Enhancements:
+- Update dependencies [#972](https://github.com/StepicOrg/stepik-ios/pull/972)
+- bundler: bump fastlane from 2.182.0 to 2.183.2 [#975](https://github.com/StepicOrg/stepik-ios/pull/975)
+
+### Bug Fixes:
+- Fix video player no sound after comes from a background at a double fast rate [#973](https://github.com/StepicOrg/stepik-ios/pull/973)
+
 # Release 1.172 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/130?closed=1)
 ### Features:
 - Debug menu test deep links [#965](https://github.com/StepicOrg/stepik-ios/pull/965)
