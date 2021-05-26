@@ -1,3 +1,14 @@
+# Release 1.174 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/132?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- Use new `preview_lesson` API [#977](https://github.com/StepicOrg/stepik-ios/pull/977)
+- bundler: bump fastlane from 2.183.2 to 2.184.0 [#979](https://github.com/StepicOrg/stepik-ios/pull/979)
+
+### Bug Fixes:
+- Fix back button menus empty titles on iOS 14 [#978](https://github.com/StepicOrg/stepik-ios/pull/978)
+
 # Release 1.173 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/131?closed=1)
 ### Features:
 - Finished steps modal [#968](https://github.com/StepicOrg/stepik-ios/pull/968)
