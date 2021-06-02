@@ -1,3 +1,13 @@
+# Release 1.175 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/133?closed=1)
+### Features:
+- User courses reviews [#982](https://github.com/StepicOrg/stepik-ios/pull/982)
+
+### Enhancements:
+- bundler: bump fastlane from 2.184.0 to 2.184.1 [#981](https://github.com/StepicOrg/stepik-ios/pull/981)
+
+### Bug Fixes:
+- None
+
 # Release 1.174 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/132?closed=1)
 ### Features:
 - None
