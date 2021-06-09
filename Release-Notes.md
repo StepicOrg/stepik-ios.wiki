@@ -1,3 +1,16 @@
+# Release 1.176 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/134?closed=1)
+### Features:
+- User course action analytics event [#984](https://github.com/StepicOrg/stepik-ios/pull/984)
+- Update continue course pressed analytics event [#985](https://github.com/StepicOrg/stepik-ios/pull/985)
+- Wishlist [#986](https://github.com/StepicOrg/stepik-ios/pull/986)
+- Course benefits APIs [#988](https://github.com/StepicOrg/stepik-ios/pull/988)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.175 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/133?closed=1)
 ### Features:
 - User courses reviews [#982](https://github.com/StepicOrg/stepik-ios/pull/982)
