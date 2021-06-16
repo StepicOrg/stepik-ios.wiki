@@ -1,3 +1,14 @@
+# Release 1.177 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/135?closed=1)
+### Features:
+- User courses reviews analytics [#990](https://github.com/StepicOrg/stepik-ios/pull/990)
+- Video player play next or previous step [#991](https://github.com/StepicOrg/stepik-ios/pull/991)
+
+### Enhancements:
+- Update dependencies [#992](https://github.com/StepicOrg/stepik-ios/pull/992)
+
+### Bug Fixes:
+- None
+
 # Release 1.176 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/134?closed=1)
 ### Features:
 - User course action analytics event [#984](https://github.com/StepicOrg/stepik-ios/pull/984)
