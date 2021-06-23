@@ -1,3 +1,15 @@
+# Release 1.178 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/136?closed=1)
+### Features:
+- Finished steps analytics [#995](https://github.com/StepicOrg/stepik-ios/pull/995)
+- Delete user account [#996](https://github.com/StepicOrg/stepik-ios/pull/996)
+- Course prices in course lists [#997](https://github.com/StepicOrg/stepik-ios/pull/997)
+
+### Enhancements:
+- bundler: bump fastlane from 2.185.1 to 2.186.0 [#999](https://github.com/StepicOrg/stepik-ios/pull/999)
+
+### Bug Fixes:
+- None
+
 # Release 1.177 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/135?closed=1)
 ### Features:
 - User courses reviews analytics [#990](https://github.com/StepicOrg/stepik-ios/pull/990)
