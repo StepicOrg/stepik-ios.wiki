@@ -1,3 +1,14 @@
+# Release 1.179 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/137?closed=1)
+### Features:
+- Course revenue [#998](https://github.com/StepicOrg/stepik-ios/pull/998)
+- Add course benefit by month API [#1001](https://github.com/StepicOrg/stepik-ios/pull/1001)
+
+### Enhancements:
+- bundler: bump fastlane from 2.186.0 to 2.187.0 [#1002](https://github.com/StepicOrg/stepik-ios/pull/1002)
+
+### Bug Fixes:
+- None
+
 # Release 1.178 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/136?closed=1)
 ### Features:
 - Finished steps analytics [#995](https://github.com/StepicOrg/stepik-ios/pull/995)
