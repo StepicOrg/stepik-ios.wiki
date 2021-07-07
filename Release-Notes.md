@@ -1,3 +1,14 @@
+# Release 1.180 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/138?closed=1)
+### Features:
+- User courses tab downloaded [#1004](https://github.com/StepicOrg/stepik-ios/pull/1004)
+- Course info review summary [#1005](https://github.com/StepicOrg/stepik-ios/pull/1005)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.179 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/137?closed=1)
 ### Features:
 - Course revenue [#998](https://github.com/StepicOrg/stepik-ios/pull/998)
