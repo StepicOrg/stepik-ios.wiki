@@ -1,3 +1,14 @@
+# Release 1.181 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/139?closed=1)
+### Features:
+- Always display filter button in explore search bar [#1007](https://github.com/StepicOrg/stepik-ios/pull/1007)
+- Course revenue tab monthly [#1009](https://github.com/StepicOrg/stepik-ios/pull/1009)
+
+### Enhancements:
+- Bump addressable from 2.7.0 to 2.8.0 [#1010](https://github.com/StepicOrg/stepik-ios/pull/1010)
+
+### Bug Fixes:
+- Fix course revenue header invalid content offset on expanding content [#1008](https://github.com/StepicOrg/stepik-ios/pull/1008)
+
 # Release 1.180 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/138?closed=1)
 ### Features:
 - User courses tab downloaded [#1004](https://github.com/StepicOrg/stepik-ios/pull/1004)
