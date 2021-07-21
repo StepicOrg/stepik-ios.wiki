@@ -1,3 +1,17 @@
+# Release 1.182 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/140?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- Add LaunchArguments.isNetworkDebuggingEnabled [a5a6eeb](https://github.com/StepicOrg/stepik-ios/pull/1014/commits/a5a6eeb933d77fd24544cecf9f2176ef91b1d2b7)
+
+### Bug Fixes:
+- Fix course revenue beneficiary percent [#1012](https://github.com/StepicOrg/stepik-ios/pull/1012)
+- Fix streaksTooltip not clickable [498ff90](https://github.com/StepicOrg/stepik-ios/pull/1014/commits/498ff905d29c334d1e4ffd332fc8904936dbdcbe)
+- Route to profile tab after success auth after onboarding [b85dfa8](https://github.com/StepicOrg/stepik-ios/pull/1014/commits/b85dfa8cd5a447926e8e3483c4cbfb9a472609a4)
+- Fix organization profile vertical scroll indicator insets [fe0a2d8](https://github.com/StepicOrg/stepik-ios/pull/1014/commits/fe0a2d89c778ebe7ec32d54364bfc4f02d92341b)
+- Fix CourseInfoTabSyllabusCellSkeletonView.cellBackgroundColor in dark mode [6e871f5](https://github.com/StepicOrg/stepik-ios/pull/1014/commits/6e871f5d11386f9410d4a7b95dd5b7b101a5bffe)
+
 # Release 1.181 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/139?closed=1)
 ### Features:
 - Always display filter button in explore search bar [#1007](https://github.com/StepicOrg/stepik-ios/pull/1007)
