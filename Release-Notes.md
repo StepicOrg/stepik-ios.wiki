@@ -1,3 +1,16 @@
+# Release 1.183 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/141?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- bundler: bump fastlane from 2.187.0 to 2.188.0 [#1016](https://github.com/StepicOrg/stepik-ios/pull/1016)
+- Bump Firebase from 8.3.0 to 8.4.0 [a84d59e](https://github.com/StepicOrg/stepik-ios/pull/1019/commits/a84d59e7b80fa8f4801e691b307a673ff4356d9a)
+- Optimize unenroll from all courses [07ab5a0](https://github.com/StepicOrg/stepik-ios/pull/1019/commits/07ab5a0ff4bf7fe110747f908449173ca71a6065)
+
+### Bug Fixes:
+- Fix streak notifications manager not checking notification permission status [#1015](https://github.com/StepicOrg/stepik-ios/pull/1015)
+- Fix clear current user data on logout [9939a4f](https://github.com/StepicOrg/stepik-ios/pull/1019/commits/9939a4fc2bfad88ff942a1ef516572fa1badb374)
+
 # Release 1.182 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/140?closed=1)
 ### Features:
 - None
