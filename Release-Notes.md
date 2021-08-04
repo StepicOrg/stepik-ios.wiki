@@ -1,3 +1,16 @@
+# Release 1.184 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/142?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- Optimize finding a particular object [#1022](https://github.com/StepicOrg/stepik-ios/pull/1022)
+- bundler: bump cocoapods from 1.10.1 to 1.10.2 [#1020](https://github.com/StepicOrg/stepik-ios/pull/1020)
+- bundler: bump fastlane from 2.188.0 to 2.189.0 [#1021](https://github.com/StepicOrg/stepik-ios/pull/1021)
+- bundler: bump fastlane from 2.189.0 to 2.190.0 [#1024](https://github.com/StepicOrg/stepik-ios/pull/1024)
+
+### Bug Fixes:
+- None
+
 # Release 1.183 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/141?closed=1)
 ### Features:
 - None
