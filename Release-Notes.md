@@ -1,3 +1,13 @@
+# Release 1.185 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/143?closed=1)
+### Features:
+- Peer review new model version [#1026](https://github.com/StepicOrg/stepik-ios/pull/1026)
+
+### Enhancements:
+- bundler: bump fastlane from 2.190.0 to 2.191.0 [#1027](https://github.com/StepicOrg/stepik-ios/pull/1027)
+
+### Bug Fixes:
+- Fix tests build [b729ceb](https://github.com/StepicOrg/stepik-ios/commit/b729ceb863e23e379e180918e0ce9053e84e36a3)
+
 # Release 1.184 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/142?closed=1)
 ### Features:
 - None
