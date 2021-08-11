@@ -4,6 +4,8 @@
 
 ### Enhancements:
 - bundler: bump fastlane from 2.190.0 to 2.191.0 [#1027](https://github.com/StepicOrg/stepik-ios/pull/1027)
+- Bump Kanna from 5.2.2 to 5.2.7 [1d09148](https://github.com/StepicOrg/stepik-ios/pull/1029/commits/1d09148edce0d808e159b3402fb625d1b46109d1)
+- Bump Firebase from 8.4.0 to 8.5.0 [ea9dc0c](https://github.com/StepicOrg/stepik-ios/pull/1029/commits/ea9dc0c384ed057ea8db68362bc177009a83efa4)
 
 ### Bug Fixes:
 - Fix tests build [b729ceb](https://github.com/StepicOrg/stepik-ios/commit/b729ceb863e23e379e180918e0ce9053e84e36a3)
