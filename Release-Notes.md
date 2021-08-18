@@ -1,5 +1,18 @@
 # Release 1.185 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/143?closed=1)
 ### Features:
+- None
+
+### Enhancements:
+- Manage codebase [2508b2f](https://github.com/StepicOrg/stepik-ios/commit/2508b2fb9147209357e6794106bafa30305ed65d)
+- Update current Swift language version [7b3eeef](https://github.com/StepicOrg/stepik-ios/commit/7b3eeef5b5e52cb359790288441929694e8ae8c0)
+- Clean up, remove legacy and unused code [b537b7d](https://github.com/StepicOrg/stepik-ios/commit/b537b7d608a6d5f9d49185c2a3728f848d02a221)
+- Bump Firebase from 8.5.0 to 8.6.0 [c4d8482](https://github.com/StepicOrg/stepik-ios/commit/c4d84823749650330f3428f886a3a0333bfc2fb5)
+
+### Bug Fixes:
+- None
+
+# Release 1.185 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/143?closed=1)
+### Features:
 - Peer review new model version [#1026](https://github.com/StepicOrg/stepik-ios/pull/1026)
 
 ### Enhancements:
