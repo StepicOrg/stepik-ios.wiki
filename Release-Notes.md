@@ -1,4 +1,4 @@
-# Release 1.185 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/143?closed=1)
+# Release 1.186 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/144?closed=1)
 ### Features:
 - None
 
