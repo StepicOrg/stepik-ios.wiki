@@ -1,3 +1,14 @@
+# Release 1.187 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/145?closed=1)
+### Features:
+- Peer review logic [#1028](https://github.com/StepicOrg/stepik-ios/pull/1028)
+- Instructor & peer review [#1018](https://github.com/StepicOrg/stepik-ios/pull/1018)
+
+### Enhancements:
+- bundler: bump fastlane from 2.191.0 to 2.192.0 [#1031](https://github.com/StepicOrg/stepik-ios/pull/1031)
+
+### Bug Fixes:
+- None
+
 # Release 1.186 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/144?closed=1)
 ### Features:
 - None
