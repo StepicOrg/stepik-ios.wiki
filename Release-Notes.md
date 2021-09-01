@@ -1,3 +1,13 @@
+# Release 1.188 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/146?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Switch Highlightr repo [#1033](https://github.com/StepicOrg/stepik-ios/pull/1033)
+
 # Release 1.187 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/145?closed=1)
 ### Features:
 - Peer review logic [#1028](https://github.com/StepicOrg/stepik-ios/pull/1028)
