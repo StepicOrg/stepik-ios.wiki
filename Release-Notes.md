@@ -1,3 +1,17 @@
+# Release 1.189 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/147?closed=1)
+### Features:
+- Course search logic [#1034](https://github.com/StepicOrg/stepik-ios/pull/1034)
+- Course search UI [#1039](https://github.com/StepicOrg/stepik-ios/pull/1039)
+- Course announcements logic [#1040](https://github.com/StepicOrg/stepik-ios/pull/1040)
+
+### Enhancements:
+- bundler: bump fastlane from 2.192.0 to 2.193.0 [#1036](https://github.com/StepicOrg/stepik-ios/pull/1036)
+- bundler: bump cocoapods from 1.10.2 to 1.11.0 [#1037](https://github.com/StepicOrg/stepik-ios/pull/1037)
+- bundler: bump fastlane from 2.193.0 to 2.193.1 [#1038](https://github.com/StepicOrg/stepik-ios/pull/1038)
+
+### Bug Fixes:
+- None
+
 # Release 1.188 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/146?closed=1)
 ### Features:
 - None
