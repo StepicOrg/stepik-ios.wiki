@@ -1,3 +1,13 @@
+# Release 1.190 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/148?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- bundler: bump cocoapods from 1.11.0 to 1.11.2 [#1044](https://github.com/StepicOrg/stepik-ios/pull/1044)
+
+### Bug Fixes:
+- Fix <details> content not visible [#1042](https://github.com/StepicOrg/stepik-ios/pull/1042)
+
 # Release 1.189 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/147?closed=1)
 ### Features:
 - Course search logic [#1034](https://github.com/StepicOrg/stepik-ios/pull/1034)
