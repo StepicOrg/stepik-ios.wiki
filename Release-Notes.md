@@ -1,3 +1,16 @@
+# Release 1.191 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/149?closed=1)
+### Features:
+- Course list gradient header enhancements [#1049](https://github.com/StepicOrg/stepik-ios/pull/1049)
+- Course info tab news [#1050](https://github.com/StepicOrg/stepik-ios/pull/1050)
+
+### Enhancements:
+- bundler: bump fastlane from 2.193.1 to 2.194.0 [#1046](https://github.com/StepicOrg/stepik-ios/pull/1046)
+- Swift 5.4 [#1047](https://github.com/StepicOrg/stepik-ios/pull/1047)
+- Update dependencies 1.191 [#1048](https://github.com/StepicOrg/stepik-ios/pull/1048)
+
+### Bug Fixes:
+- None
+
 # Release 1.190 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/148?closed=1)
 ### Features:
 - None
