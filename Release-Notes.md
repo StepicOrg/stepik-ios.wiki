@@ -1,3 +1,16 @@
+# Release 1.192 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/150?closed=1)
+### Features:
+- iOS 15 support [#1013](https://github.com/StepicOrg/stepik-ios/pull/1013)
+- Course info tab news teacher mode [#1052](https://github.com/StepicOrg/stepik-ios/pull/1052)
+
+### Enhancements:
+- bundler: bump fastlane from 2.194.0 to 2.195.0 [#1054](https://github.com/StepicOrg/stepik-ios/pull/1054)
+- Clean up analytics [#1055](https://github.com/StepicOrg/stepik-ios/pull/1055)
+- User courses reviews enhancements [#1056](https://github.com/StepicOrg/stepik-ios/pull/1056)
+
+### Bug Fixes:
+- None
+
 # Release 1.191 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/149?closed=1)
 ### Features:
 - Course list gradient header enhancements [#1049](https://github.com/StepicOrg/stepik-ios/pull/1049)
