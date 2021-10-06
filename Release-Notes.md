@@ -1,3 +1,13 @@
+# Release 1.193 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/151?closed=1)
+### Features:
+- Siri Shortcuts [#1059](https://github.com/StepicOrg/stepik-ios/pull/1059)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Fix video player automatically plays after background [#1058](https://github.com/StepicOrg/stepik-ios/pull/1058)
+
 # Release 1.192 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/150?closed=1)
 ### Features:
 - iOS 15 support [#1013](https://github.com/StepicOrg/stepik-ios/pull/1013)
