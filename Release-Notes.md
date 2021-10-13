@@ -1,3 +1,14 @@
+# Release 1.194 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/152?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- Update dependencies 1.194 [#1063](https://github.com/StepicOrg/stepik-ios/pull/1063)
+
+### Bug Fixes:
+- Fix lesson cache miss on refresh data [#1061](https://github.com/StepicOrg/stepik-ios/pull/1061)
+- Fix lesson navigation unavailable when presented from course search [#1062](https://github.com/StepicOrg/stepik-ios/pull/1062)
+
 # Release 1.193 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/151?closed=1)
 ### Features:
 - Siri Shortcuts [#1059](https://github.com/StepicOrg/stepik-ios/pull/1059)
