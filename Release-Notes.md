@@ -1,3 +1,16 @@
+# Release 1.195 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/153?closed=1)
+### Features:
+- Set remote config's properties as custom analytics user properties [#1068](https://github.com/StepicOrg/stepik-ios/pull/1068)
+- Course info new course purchase UI [#1069](https://github.com/StepicOrg/stepik-ios/pull/1069)
+
+### Enhancements:
+- UITests/add login tests [#1064](https://github.com/StepicOrg/stepik-ios/pull/1064)
+- RemoteConfig clean up [#1066](https://github.com/StepicOrg/stepik-ios/pull/1066)
+- bundler: bump fastlane from 2.195.0 to 2.196.0 [#1067](https://github.com/StepicOrg/stepik-ios/pull/1067)
+
+### Bug Fixes:
+- None
+
 # Release 1.194 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/152?closed=1)
 ### Features:
 - None
