@@ -1,3 +1,14 @@
+# Release 1.196 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/154?closed=1)
+### Features:
+- Debug menu manage remote & local flags [#1073](https://github.com/StepicOrg/stepik-ios/pull/1073)
+
+### Enhancements:
+- Update dependencies 1.196 [#1071](https://github.com/StepicOrg/stepik-ios/pull/1071)
+- bundler: bump fastlane from 2.196.0 to 2.197.0 [#1072](https://github.com/StepicOrg/stepik-ios/pull/1072)
+
+### Bug Fixes:
+- None
+
 # Release 1.195 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/153?closed=1)
 ### Features:
 - Set remote config's properties as custom analytics user properties [#1068](https://github.com/StepicOrg/stepik-ios/pull/1068)
