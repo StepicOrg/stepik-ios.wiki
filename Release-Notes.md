@@ -4,6 +4,7 @@
 - Migrate to wish-lists API [#1080](https://github.com/StepicOrg/stepik-ios/pull/1080)
 
 ### Enhancements:
+- bundler: bump fastlane from 2.197.0 to 2.198.1 [#1078](https://github.com/StepicOrg/stepik-ios/pull/1078)
 - Update dependencies 1.201 [#1079](https://github.com/StepicOrg/stepik-ios/pull/1079)
 
 ### Bug Fixes:
