@@ -1,3 +1,14 @@
+# Release 1.201 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/156?closed=1)
+### Features:
+- New purchase flow calculate price [#1075](https://github.com/StepicOrg/stepik-ios/pull/1075)
+- Migrate to wish-lists API [#1080](https://github.com/StepicOrg/stepik-ios/pull/1080)
+
+### Enhancements:
+- Update dependencies 1.201 [#1079](https://github.com/StepicOrg/stepik-ios/pull/1079)
+
+### Bug Fixes:
+- None
+
 # Release 1.196 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/154?closed=1)
 ### Features:
 - Debug menu manage remote & local flags [#1073](https://github.com/StepicOrg/stepik-ios/pull/1073)
