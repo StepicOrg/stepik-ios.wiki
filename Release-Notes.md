@@ -1,3 +1,13 @@
+# Release 1.202 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/157?closed=1)
+### Features:
+- New purchase flow calculate price improvements APPS-3445
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.201 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/156?closed=1)
 ### Features:
 - New purchase flow calculate price [#1075](https://github.com/StepicOrg/stepik-ios/pull/1075)
