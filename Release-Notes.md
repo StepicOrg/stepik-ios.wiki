@@ -1,3 +1,13 @@
+# Release 1.203 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/158?closed=1)
+### Features:
+- New purchase flow buy course [#1082](https://github.com/StepicOrg/stepik-ios/pull/1082)
+
+### Enhancements:
+- bundler: bump fastlane from 2.198.1 to 2.199.0 [#1084](https://github.com/StepicOrg/stepik-ios/pull/1084)
+
+### Bug Fixes:
+- None
+
 # Release 1.202 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/157?closed=1)
 ### Features:
 - New purchase flow calculate price improvements APPS-3445
