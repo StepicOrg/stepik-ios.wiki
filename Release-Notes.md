@@ -1,3 +1,14 @@
+# Release 1.204 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/159?closed=1)
+### Features:
+- None
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Fix course has certificate [#1086](https://github.com/StepicOrg/stepik-ios/pull/1086)
+- Fix section is reachable [#1087](https://github.com/StepicOrg/stepik-ios/pull/1087)
+
 # Release 1.203 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/158?closed=1)
 ### Features:
 - New purchase flow buy course [#1082](https://github.com/StepicOrg/stepik-ios/pull/1082)
