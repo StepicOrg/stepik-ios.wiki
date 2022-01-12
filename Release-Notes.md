@@ -1,3 +1,15 @@
+# Release 1.205 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/160?closed=1)
+### Features:
+- Course revenue fixes [#1090](https://github.com/StepicOrg/stepik-ios/pull/1090)
+- Course revenue display manual course benefits [#1091](https://github.com/StepicOrg/stepik-ios/pull/1091)
+- Local notifications analytics [#1092](https://github.com/StepicOrg/stepik-ios/pull/1092)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.204 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/159?closed=1)
 ### Features:
 - None
