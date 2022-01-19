@@ -1,3 +1,15 @@
+# Release 1.206 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/161?closed=1)
+### Features:
+- IAP forward original errors [#1096](https://github.com/StepicOrg/stepik-ios/pull/1096)
+- Course info restore purchase [#1097](https://github.com/StepicOrg/stepik-ios/pull/1097)
+
+### Enhancements:
+- bundler: bump fastlane from 2.199.0 to 2.200.0 [#1094](https://github.com/StepicOrg/stepik-ios/pull/1094)
+- Update dependencies 1.206 [#1095](https://github.com/StepicOrg/stepik-ios/pull/1095)
+
+### Bug Fixes:
+- None
+
 # Release 1.205 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/160?closed=1)
 ### Features:
 - Course revenue fixes [#1090](https://github.com/StepicOrg/stepik-ios/pull/1090)
