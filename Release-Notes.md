@@ -1,3 +1,15 @@
+# Release 1.207 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/162?closed=1)
+### Features:
+- Increase timeout interval for requests [#1099](https://github.com/StepicOrg/stepik-ios/pull/1099)
+- Finished demo lesson modal add course to wishlist [#1103](https://github.com/StepicOrg/stepik-ios/pull/1103)
+
+### Enhancements:
+- bundler: bump fastlane from 2.200.0 to 2.201.1 [#1100](https://github.com/StepicOrg/stepik-ios/pull/1100)
+- bundler: bump fastlane from 2.201.1 to 2.201.2 [#1101](https://github.com/StepicOrg/stepik-ios/pull/1101)
+
+### Bug Fixes:
+- Finished demo lesson modal fixes [#1102](https://github.com/StepicOrg/stepik-ios/pull/1102)
+
 # Release 1.206 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/161?closed=1)
 ### Features:
 - IAP forward original errors [#1096](https://github.com/StepicOrg/stepik-ios/pull/1096)
