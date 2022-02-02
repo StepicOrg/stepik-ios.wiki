@@ -1,3 +1,13 @@
+# Release 1.207 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/163?closed=1)
+### Features:
+- Course list new progress with certificate [#1108](https://github.com/StepicOrg/stepik-ios/pull/1108)
+
+### Enhancements:
+- bundler: bump fastlane from 2.201.2 to 2.203.0 [#1107](https://github.com/StepicOrg/stepik-ios/pull/1107)
+
+### Bug Fixes:
+- None
+
 # Release 1.207 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/162?closed=1)
 ### Features:
 - Increase timeout interval for requests [#1099](https://github.com/StepicOrg/stepik-ios/pull/1099)
