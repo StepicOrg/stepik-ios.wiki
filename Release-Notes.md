@@ -1,4 +1,15 @@
-# Release 1.207 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/163?closed=1)
+# Release 1.209 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/164?closed=1)
+### Features:
+- Course info tab info UI updates [#1112](https://github.com/StepicOrg/stepik-ios/pull/1112)
+- Certificates change recipient name [#1114](https://github.com/StepicOrg/stepik-ios/pull/1114)
+
+### Enhancements:
+- bundler: bump fastlane from 2.204.1 to 2.204.2 [#1113](https://github.com/StepicOrg/stepik-ios/pull/1113)
+
+### Bug Fixes:
+- None
+
+# Release 1.208 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/163?closed=1)
 ### Features:
 - Course list new progress with certificate [#1108](https://github.com/StepicOrg/stepik-ios/pull/1108)
 
