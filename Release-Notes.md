@@ -5,7 +5,7 @@
 - Authors promo banners [#1120](https://github.com/StepicOrg/stepik-ios/pull/1120)
 
 ### Enhancements:
-- None
+- bundler: bump fastlane from 2.204.2 to 2.204.3 [#1118](https://github.com/StepicOrg/stepik-ios/pull/1118)
 
 ### Bug Fixes:
 - None
