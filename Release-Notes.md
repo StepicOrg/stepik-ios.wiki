@@ -1,3 +1,15 @@
+# Release 1.210 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/164?closed=1)
+### Features:
+- Model module [#1117](https://github.com/StepicOrg/stepik-ios/pull/1117)
+- New home release v1 [#1119](https://github.com/StepicOrg/stepik-ios/pull/1119)
+- Authors promo banners [#1120](https://github.com/StepicOrg/stepik-ios/pull/1120)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.209 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/164?closed=1)
 ### Features:
 - Course info tab info UI updates [#1112](https://github.com/StepicOrg/stepik-ios/pull/1112)
