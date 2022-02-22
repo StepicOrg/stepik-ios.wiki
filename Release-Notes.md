@@ -1,4 +1,4 @@
-# Release 1.210 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/164?closed=1)
+# Release 1.210 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/165?closed=1)
 ### Features:
 - Model module [#1117](https://github.com/StepicOrg/stepik-ios/pull/1117)
 - New home release v1 [#1119](https://github.com/StepicOrg/stepik-ios/pull/1119)
