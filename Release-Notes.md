@@ -1,3 +1,14 @@
+# Release 1.211 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/166?closed=1)
+### Features:
+- New purchase flow start IAP flow from course [#1123](https://github.com/StepicOrg/stepik-ios/pull/1123)
+- Update course info header view layout [#1124](https://github.com/StepicOrg/stepik-ios/pull/1124)
+
+### Enhancements:
+- Raise minimum deployment target to iOS 12.0 [#1122](https://github.com/StepicOrg/stepik-ios/pull/1122)
+
+### Bug Fixes:
+- None
+
 # Release 1.210 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/165?closed=1)
 ### Features:
 - Model module [#1117](https://github.com/StepicOrg/stepik-ios/pull/1117)
