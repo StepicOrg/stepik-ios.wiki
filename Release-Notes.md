@@ -1,3 +1,14 @@
+# Release 1.212 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/167?closed=1)
+### Features:
+- Fix next unit navigation no section data [#1126](https://github.com/StepicOrg/stepik-ios/pull/1126)
+- Update App Store metadata [#1128](https://github.com/StepicOrg/stepik-ios/pull/1128)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.211 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/166?closed=1)
 ### Features:
 - New purchase flow start IAP flow from course [#1123](https://github.com/StepicOrg/stepik-ios/pull/1123)
