@@ -1,3 +1,13 @@
+# Release 1.213 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/168?closed=1)
+### Features:
+- Update purchase button behavior [#1129](https://github.com/StepicOrg/stepik-ios/pull/1129)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- None
+
 # Release 1.212 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/167?closed=1)
 ### Features:
 - Fix next unit navigation no section data [#1126](https://github.com/StepicOrg/stepik-ios/pull/1126)
