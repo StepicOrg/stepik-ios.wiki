@@ -1,3 +1,15 @@
+# Release 1.214 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/169?closed=1)
+### Features:
+- Certificate detail screen [#1133](https://github.com/StepicOrg/stepik-ios/pull/1133)
+- New certificates list [#1134](https://github.com/StepicOrg/stepik-ios/pull/1134)
+
+### Enhancements:
+- None
+
+### Bug Fixes:
+- Deep link to course info [#1131](https://github.com/StepicOrg/stepik-ios/pull/1131)
+- Fix unsupported code languages [#1132](https://github.com/StepicOrg/stepik-ios/pull/1132)
+
 # Release 1.213 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/168?closed=1)
 ### Features:
 - Update purchase button behavior [#1129](https://github.com/StepicOrg/stepik-ios/pull/1129)
