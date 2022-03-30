@@ -1,3 +1,15 @@
+# Release 1.216 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/171?closed=1)
+### Features:
+- Social auth disable FB [#1138](https://github.com/StepicOrg/stepik-ios/pull/1138)
+
+### Enhancements:
+- bundler: bump fastlane from 2.204.3 to 2.205.0 [#1136](https://github.com/StepicOrg/stepik-ios/pull/1136)
+- bundler: bump cocoapods from 1.11.2 to 1.11.3 [#1137](https://github.com/StepicOrg/stepik-ios/pull/1137)
+- bundler: bump fastlane from 2.205.0 to 2.205.1 [#1140](https://github.com/StepicOrg/stepik-ios/pull/1140)
+
+### Bug Fixes:
+- Fix promo banner not clickable [#1139](https://github.com/StepicOrg/stepik-ios/pull/1139)
+
 # Release 1.214 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/169?closed=1)
 ### Features:
 - Certificate detail screen [#1133](https://github.com/StepicOrg/stepik-ios/pull/1133)
