@@ -1,3 +1,13 @@
+# Release 1.217 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/172?closed=1)
+### Features:
+- Analytics accessibility [#1142](https://github.com/StepicOrg/stepik-ios/pull/1142)
+
+### Enhancements:
+- Bump cocoapods-downloader from 1.6.2 to 1.6.3 [#1143](https://github.com/StepicOrg/stepik-ios/pull/1143)
+
+### Bug Fixes:
+- None
+
 # Release 1.216 [milestone](https://github.com/StepicOrg/stepik-ios/milestone/171?closed=1)
 ### Features:
 - Social auth disable FB [#1138](https://github.com/StepicOrg/stepik-ios/pull/1138)
